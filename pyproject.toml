@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "attention-based-compression"
+version = "0.1.0"
+description = "ProphetKV-inspired query-attention prompt compression for RAG"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Edward H." }]
+dependencies = [
+    "torch>=2.1",
+    "transformers>=4.45",
+    "accelerate>=0.30",
+    "datasets>=2.18",
+    "huggingface_hub>=0.23",
+    "pyyaml>=6.0",
+    "matplotlib>=3.8",
+    "jinja2>=3.1",
+    "numpy>=1.26",
+]
+
+[project.optional-dependencies]
+notebook = ["jupyter>=1.0", "ipykernel>=6.29"]
+dev = ["pytest>=8.0", "pytest-cov>=4.1"]
+
+[tool.setuptools]
+packages = ["compression"]
+
+[project.scripts]
+run-attention-compression = "scripts.run_attention_compression:main"

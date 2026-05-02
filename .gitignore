@@ -1,0 +1,38 @@
+# Internal working spec and implementation plan (private)
+plan/
+
+# Run outputs (large, regenerable)
+outputs/
+
+# Hugging Face cache
+.cache/
+~/.cache/huggingface/
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+
+# Notebook checkpoints (keep notebooks themselves)
+.ipynb_checkpoints/
+
+# IDE/editor
+.vscode/
+.idea/
+.DS_Store
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Logs and credentials
+*.log
+.env
+.env.local
