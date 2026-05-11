@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Were Scott Derrickson and Ed Wood of the same nationality?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Scott Derrickson]
+Scott Derrickson (born American director, screenwriter producer.  He lives Angeles, California. horror
+
+[DOC 2 | id=doc_gold_1 | title=Ed Wood]
+Edward Davis Wood Jr. (October 10, 1924 – 1978) was American filmmaker, director.
+
+[DOC 3 | id=doc_2 | title=Matt Busby]
+Sir Alexander Matthew Busby, CBE, (26 May 1909 – 20 1994) was a Scottish football player and manager, managed Manchester United 1945 1969 again 1970–71 season.  He is widely regarded the greatest managers time.  His managerial records longevity Manchester United surpassed Sir Alex Ferguson.
+
+[DOC 4 | id=doc_3 | title=Neosho State Fishing Lake]
+Neosho State Lake, also known Lake McKinley is located in state of Kansas.  Located mi north highway 59 east Rd city Parsons, Kansas, USA.  Construction this lake completed 1927.  The 92 acre water.  There 124 public acres lake.  Fishing, camping, popular activities. park house, grills, toilets hydrant.  Below McKinley dam a release youth fishing anglers age 15 under adult.  The lake is operated the Kansas Department of Wildlife Parks.
+
+[DOC 5 | id=doc_4 | title=Office of Population Affairs]
+The Office of Population United States of of the the well issues. 1970 Dec. 24.  1970), of the the of Adolescent Pregnancy of Research Evaluation.
+Answer:

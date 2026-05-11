@@ -5,15 +5,21 @@ from __future__ import annotations
 from compression.data_types import Context, PromptSegment, RAGExample
 
 INSTRUCTION = (
-    "You are a helpful assistant. Give a single, concise answer to the question "
-    "using the provided contexts.\nIf the provided contexts are not sufficient, "
-    "you may also use your own knowledge."
+    "You are a question-answering assistant. Read the contexts and answer the question "
+    "with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from "
+    "the context. Do not write a full sentence, do not restate the question, and do not "
+    "add explanations. For yes/no questions reply with exactly 'yes' or 'no'. "
+    "If the contexts do not contain the answer, reply with the shortest answer span you "
+    "can recall from your own knowledge — never refuse and never say the contexts lack the answer."
 )
 
 INSTRUCTION_RANKIFY = (
-    "You are a helpful assistant. Give a single, concise answer to the question "
-    "using the provided contexts.\nIf the provided contexts are not sufficient, "
-    "you may also use your own knowledge"
+    "You are a question-answering assistant. Read the contexts and answer the question "
+    "with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from "
+    "the context. Do not write a full sentence, do not restate the question, and do not "
+    "add explanations. For yes/no questions reply with exactly 'yes' or 'no'. "
+    "If the contexts do not contain the answer, reply with the shortest answer span you "
+    "can recall from your own knowledge — never refuse and never say the contexts lack the answer"
 )
 
 
@@ -70,5 +76,3 @@ def build_generation_prompt(question: str, compressed_context: str) -> str:
     )
 
 
-def assemble_segment_text(segments: list[PromptSegment]) -> str:
-    return "".join(seg.text for seg in segments)

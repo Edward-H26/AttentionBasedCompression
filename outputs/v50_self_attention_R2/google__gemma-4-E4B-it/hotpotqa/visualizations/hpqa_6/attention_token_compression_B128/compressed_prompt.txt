@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Eenasul Fateh]
+Eenasul Fateh known by his stage name Aladin, is Bangladeshi-British cultural practitioner, magician, former consultant.
+
+[DOC 2 | id=doc_gold_1 | title=Management consulting]
+Management consulting is the helping organizations to improve their performance, operating primarily the consultants
+
+[DOC 3 | id=doc_2 | title=Snoecks]
+Snoecks is a focuses Mueck,
+
+[DOC 4 | id=doc_3 | title=P'ent'ay]
+P'ent' (from also transliterated an term Christian Protestant denomination, widely Ethiopia Eritreans  The term coined 1960s  Today, are of a shortening the  Some the equivalent Evangelicals. denominations the P'ent'ay been influenced ...
+
+[DOC 5 | id=doc_4 | title=Mikhail Gorbachev]
+Mikhail Sergey born 2 1931) a former the the 1985 1991. the the 1989, 1989 Union]]
+Answer:

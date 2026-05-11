@@ -13,6 +13,7 @@ from compression.attention_scorer import AttentionScorer, detect_qwen, load_mode
 from compression.baselines import first_n_baseline
 from compression.budget_allocator import allocate_and_select
 from compression.config import CompressionConfig
+from compression.inference_api import HFInferenceGenerator, load_hf_token_from_env
 from compression.data_types import (
     CompressedContext,
     CompressionResult,
@@ -26,7 +27,7 @@ from compression.data_types import (
 )
 from compression.evaluation import best_em_f1
 from compression.failure_policy import FailureRateExceeded, FailureTracker
-from compression.generation import run_generation, strip_think_tags
+from compression.generation import run_generation
 from compression.latency import timed_run
 from compression.logging_utils import (
     JsonlWriter,
@@ -43,8 +44,8 @@ from compression.visualization import (
     save_attention_heatmap,
     save_chunk_allocation_chart,
     save_text,
-    save_word_overlay_html,
-    save_zoom_heatmap,
+    save_word_overlay_png,
+    save_word_overlay_text,
 )
 from compression.word_units import group_word_units
 
@@ -83,6 +84,8 @@ def _process_example_for_budget(
     dataset: str,
     scoring_latency_s: float,
     usable_layer_fraction: float,
+    generate_fn=None,
+    llmlingua_compressor=None,
 ) -> tuple[CompressionResult, SelectionResult, CompressedContext]:
     compress_start = time.perf_counter()
     if method == "attention_token_compression":
@@ -107,22 +110,37 @@ def _process_example_for_budget(
             word_units=word_units,
             budget=budget,
         )
+    elif method == "llmlingua2":
+        from compression.llmlingua_baseline import llmlingua2_compress
+        if llmlingua_compressor is None:
+            raise RuntimeError("method='llmlingua2' requires baselines.llmlingua2=true and a loaded compressor.")
+        compressed, selection = llmlingua2_compress(
+            compressor=llmlingua_compressor,
+            contexts=contexts,
+            question=example.question,
+            budget_tokens=budget,
+            tokenizer=tokenizer,
+        )
     else:
         raise ValueError(f"Unknown method: {method}")
     compression_latency_s = time.perf_counter() - compress_start
 
     chat_kwargs = _qwen_chat_template_kwargs(model_id, config)
 
-    def gen_fn() -> tuple[str, str, int]:
-        return run_generation(
-            model=model,
-            tokenizer=tokenizer,
-            question=example.question,
-            compressed_context=compressed.text,
-            config=config.generation,
-            use_chat_template=config.scoring.use_chat_template,
-            chat_template_kwargs=chat_kwargs,
-        )
+    if generate_fn is None:
+        def gen_fn() -> tuple[str, str, int]:
+            return run_generation(
+                model=model,
+                tokenizer=tokenizer,
+                question=example.question,
+                compressed_context=compressed.text,
+                config=config.generation,
+                use_chat_template=config.scoring.use_chat_template,
+                chat_template_kwargs=chat_kwargs,
+            )
+    else:
+        def gen_fn() -> tuple[str, str, int]:
+            return generate_fn(example.question, compressed.text)
 
     (prediction, raw_prompt, full_prompt_tokens), gen_latency_s, _ = timed_run(
         fn=gen_fn,
@@ -175,6 +193,8 @@ def process_example(
     writers: dict[str, Any],
     failure_tracker: FailureTracker,
     visualize: bool,
+    generate_fn=None,
+    llmlingua_compressor=None,
 ) -> Optional[list[CompressionResult]]:
     failure_tracker.record_attempt(model_id, dataset)
     contexts = example.contexts[:config.raw_top_k]
@@ -205,11 +225,17 @@ def process_example(
         scoring_latency_s = time.perf_counter() - score_start
         usable_fraction = score_result.diagnostics.get("usable_layer_fraction", 1.0)
 
+        if len(score_result.doc_scores) != len(tokenized.document_positions):
+            raise RuntimeError(
+                f"doc_scores length ({len(score_result.doc_scores)}) does not match "
+                f"document_positions length ({len(tokenized.document_positions)}); "
+                "scoring/tokenization desynced."
+            )
         scores_by_doc_position: dict[int, float] = {}
-        for pos, score in zip(tokenized.document_positions, score_result.doc_scores.tolist()):
+        doc_scores_list = score_result.doc_scores.tolist()
+        for pos, score in zip(tokenized.document_positions, doc_scores_list):
             scores_by_doc_position[pos] = float(score)
-        for pos, rec_idx in zip(tokenized.document_positions, range(len(tokenized.document_positions))):
-            tokenized.token_records[pos].attention_score = float(score_result.doc_scores[rec_idx].item())
+            tokenized.token_records[pos].attention_score = float(score)
 
         word_units = group_word_units(
             token_records=tokenized.token_records,
@@ -242,6 +268,8 @@ def process_example(
     methods: list[str] = ["attention_token_compression"]
     if config.baselines.first_n:
         methods.append(fn_label)
+    if config.baselines.llmlingua2 and llmlingua_compressor is not None:
+        methods.append("llmlingua2")
 
     results: list[CompressionResult] = []
     allocations_by_budget_attn: dict[int, dict[str, int]] = {}
@@ -264,6 +292,8 @@ def process_example(
                     dataset=dataset,
                     scoring_latency_s=scoring_latency_s,
                     usable_layer_fraction=usable_fraction,
+                    generate_fn=generate_fn,
+                    llmlingua_compressor=llmlingua_compressor,
                 )
                 results.append(result)
                 if method == "attention_token_compression":
@@ -280,14 +310,30 @@ def process_example(
                     viz_dir.mkdir(parents=True, exist_ok=True)
                     if method == "attention_token_compression":
                         save_attention_heatmap(score_result, tokenized, viz_dir / "attention_heatmap.png")
-                    save_word_overlay_html(
+                    save_word_overlay_text(
                         token_records=tokenized.token_records,
                         word_units=word_units,
                         selection=selection,
-                        output_path=viz_dir / "token_overlay.html",
+                        output_path=viz_dir / "token_overlay.md",
+                        title=f"{example.example_id} | {method} | B={budget}",
+                        question=example.question,
+                        gold_answers=list(example.answers),
+                        prediction=result.prediction,
+                        em=result.em,
+                        f1=result.f1,
+                        model_id=model_id,
+                        dataset=dataset,
+                    )
+                    save_word_overlay_png(
+                        token_records=tokenized.token_records,
+                        word_units=word_units,
+                        selection=selection,
+                        output_path=viz_dir / "token_overlay.png",
                         title=f"{example.example_id} | {method} | B={budget}",
                     )
                     save_text(viz_dir / "compressed_prompt.txt", result.compressed_prompt)
+            except FailureRateExceeded:
+                raise
             except Exception as exc:
                 info = {
                     "example_id": example.example_id,
@@ -300,6 +346,10 @@ def process_example(
                     "dataset": dataset,
                 }
                 write_failure_record(writers["failures"], info)
+                try:
+                    failure_tracker.record_failure(model_id, dataset, info)
+                except FailureRateExceeded:
+                    raise
 
     raw_compressed = CompressedContext(
         text="\n\n".join(
@@ -317,16 +367,20 @@ def process_example(
 
     chat_kwargs = _qwen_chat_template_kwargs(model_id, config)
     try:
-        def raw_gen() -> tuple[str, str, int]:
-            return run_generation(
-                model=model,
-                tokenizer=tokenizer,
-                question=example.question,
-                compressed_context=raw_compressed.text,
-                config=config.generation,
-                use_chat_template=config.scoring.use_chat_template,
-                chat_template_kwargs=chat_kwargs,
-            )
+        if generate_fn is None:
+            def raw_gen() -> tuple[str, str, int]:
+                return run_generation(
+                    model=model,
+                    tokenizer=tokenizer,
+                    question=example.question,
+                    compressed_context=raw_compressed.text,
+                    config=config.generation,
+                    use_chat_template=config.scoring.use_chat_template,
+                    chat_template_kwargs=chat_kwargs,
+                )
+        else:
+            def raw_gen() -> tuple[str, str, int]:
+                return generate_fn(example.question, raw_compressed.text)
 
         (prediction, raw_prompt, full_prompt_tokens), raw_gen_latency_s, _ = timed_run(
             fn=raw_gen,
@@ -342,7 +396,9 @@ def process_example(
             model_id=model_id,
             dataset=dataset,
             method=raw_label,
-            budget=raw_compressed.compressed_doc_token_count,
+            # Sentinel: -1 means "no compression budget applied" (raw top-K).
+            # Per-example original-doc-token count is in compressed_context.
+            budget=-1,
             question=example.question,
             answers=example.answers,
             compressed_context=raw_compressed,
@@ -386,6 +442,26 @@ def process_example(
     return results
 
 
+def _build_hf_api_generate_fn(model_id: str, tokenizer, config: CompressionConfig):
+    token = load_hf_token_from_env()
+    if not token:
+        raise RuntimeError(
+            "Generation backend is 'hf_inference_api' but no HUGGINGFACE_TOKEN found "
+            "in the environment or .env file."
+        )
+    generator = HFInferenceGenerator(model_id=model_id, api_key=token)
+
+    def _fn(question: str, compressed_context: str):
+        return generator.generate(
+            question=question,
+            compressed_context=compressed_context,
+            config=config.generation,
+            tokenizer=tokenizer,
+        )
+
+    return _fn
+
+
 def run_pipeline(
     config: CompressionConfig,
     examples_by_dataset: dict[str, list[RAGExample]],
@@ -398,9 +474,63 @@ def run_pipeline(
     )
     summary: dict[str, Any] = {"models": {}}
 
+    backend = (config.generation.backend or "local").lower()
+    use_api = backend == "hf_inference_api"
+
+    # Optionally construct the LLMLingua-2 baseline compressor once. It is
+    # shared across all (model, dataset, example) iterations.
+    llmlingua_compressor = None
+    if getattr(config.baselines, "llmlingua2", False):
+        try:
+            from compression.llmlingua_baseline import build_llmlingua_compressor
+            llmlingua_compressor = build_llmlingua_compressor(
+                model_id=getattr(config.baselines, "llmlingua2_model_id",
+                                 "microsoft/llmlingua-2-xlm-roberta-large-meetingbank"),
+            )
+            print(f"[orchestrator] LLMLingua-2 baseline loaded: "
+                  f"{config.baselines.llmlingua2_model_id}", flush=True)
+        except Exception as exc:
+            print(f"[orchestrator] LLMLingua-2 load failed; baseline disabled: {exc!s}",
+                  flush=True)
+            llmlingua_compressor = None
+
+    shared_scoring_model = None
+    shared_scoring_tokenizer = None
+    shared_scorer = None
+    shared_scoring_model_id = config.scoring_model_id
+
+    if use_api or shared_scoring_model_id:
+        scoring_id = shared_scoring_model_id or config.models[0]
+        shared_scoring_model, shared_scoring_tokenizer = load_model_and_tokenizer(
+            scoring_id, config.scoring
+        )
+        shared_scorer = AttentionScorer(
+            model=shared_scoring_model,
+            tokenizer=shared_scoring_tokenizer,
+            config=config.scoring,
+            model_id=scoring_id,
+        )
+        summary["scoring_model_id"] = scoring_id
+
+    summary["generation_backend"] = backend
+
     for model_id in config.models:
-        model, tokenizer = load_model_and_tokenizer(model_id, config.scoring)
-        scorer = AttentionScorer(model=model, tokenizer=tokenizer, config=config.scoring, model_id=model_id)
+        if use_api:
+            model = shared_scoring_model
+            tokenizer = shared_scoring_tokenizer
+            scorer = shared_scorer
+            generate_fn = _build_hf_api_generate_fn(model_id, tokenizer, config)
+        elif shared_scoring_model_id:
+            model = shared_scoring_model
+            tokenizer = shared_scoring_tokenizer
+            scorer = shared_scorer
+            generate_fn = None  # local generation uses the same shared model
+        else:
+            model, tokenizer = load_model_and_tokenizer(model_id, config.scoring)
+            scorer = AttentionScorer(
+                model=model, tokenizer=tokenizer, config=config.scoring, model_id=model_id
+            )
+            generate_fn = None
         summary["models"][model_id] = {}
         for dataset, examples in examples_by_dataset.items():
             writers = open_writers(output_root, model_id, dataset)
@@ -421,6 +551,8 @@ def run_pipeline(
                             writers=writers,
                             failure_tracker=failure_tracker,
                             visualize=visualize,
+                            generate_fn=generate_fn,
+                            llmlingua_compressor=llmlingua_compressor,
                         )
                         if results is None:
                             n_failed += 1
@@ -443,7 +575,13 @@ def run_pipeline(
                 "failed": n_failed,
             }
 
-        del model, tokenizer, scorer
+        if not (use_api or shared_scoring_model_id):
+            del model, tokenizer, scorer
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+
+    if (use_api or shared_scoring_model_id) and shared_scoring_model is not None:
+        del shared_scoring_model, shared_scoring_tokenizer, shared_scorer
         if torch.cuda.is_available():
             torch.cuda.empty_cache()
 

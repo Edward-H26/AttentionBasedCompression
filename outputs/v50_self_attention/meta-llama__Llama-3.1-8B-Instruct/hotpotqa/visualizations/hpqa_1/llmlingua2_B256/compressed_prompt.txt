@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+Contexts:
+1 title=Shirley Temple
+ (April 23, 1928 February 10, 2014) American actress singer dancer businesswoman diplomat Hollywood one box-office child 1935 1938. ambassador Ghana Czechoslovakia Chief Protocol.
+ 2 title and Tell film
+ 1945 comedy film Shirley Temple Corliss Archer. two teenage girls boys. bickering problems.
+ 3_2 title Bible (series
+ five-volume manga series Christian Bible non-profit. English Japanese illustrated Japanese manga artist. adapted Bible Hidenori Kumai. first two books Kozumi Shinozawa remaining three. first Messiah 2006 four gospels Matthew Mark Luke John. Metamorphosis (2008) Acts Paul's letters. Mutiny" Genesis Exodus. Melech" (2010) reign David.fifth final Messengers (2011) King Solomon prophets Esther messiah.
+ Kirk
+ north East Lothian. south shore Firth Forth 21 miles east Edinburgh two miles west North Berwick A198 road. church grid.
+ School Adelaide
+ independent Uniting Church Early 12 coeducational boarding school Marion South Australia 12 km south Adelaide. Methodist Prime Minister Robert Menzies 1961 named Westminster. co-educational 1978 1150 students.
+Answer:

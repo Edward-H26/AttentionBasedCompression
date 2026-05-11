@@ -1,0 +1,11 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Laleli Mosque]
+The Laleli Mosque (Turkish: "Laleli Camii, or Tulip Mosque" ) is an 18th-century Ottoman imperial mosque located in Laleli, Fatih, Istanbul, Turkey.
+
+[DOC 2 | id=doc_gold_1 | title=Esma Sultan Mansion]
+The Esma Sultan Mansion (Turkish: "Esma Sultan Yalısı" ), a historical yalı (English: waterside mansion ) located at Bosphorus in Ortaköy neighborhood of Istanbul, Turkey and named after its original owner Esma Sultan, is used today as a cultural center after being redeveloped.
+
+[DOC 3 | id=doc_2 | title=Jon St. Andre]
+Jon St. Andre (born December 8, 1939 in Ishpeming, Michigan) is an American former ski jumper
+Answer:

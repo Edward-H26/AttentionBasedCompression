@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Was Abraham Lincoln the sixteenth President of the United States?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+Near the end of his career Faraday proposed that electromagnetic extended the the conductor. This idea rejected by his fellow scientists, and Faraday did not live to see this idea eventually accepted. Faraday's concept of lines of flux charged bodies and magnets provided visualize electric and fields. That mental model crucial to the successful development of electromechanical devices which dominated engineering and industry for the remainder of the 19th century.
+
+[DOC 2 | id=doc_gold | title=Wikipedia]
+* "If you would cause your view ... to be acknowledged by scientific men; you would do a great service to science. If you would even get them to say yes or no to your conclusions it would help to clear the future progress. I believe some hesitate because they do not like their thoughts disturbed." From Life and Letters, 2:389.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+*  Holmes, James R.  Theodore Roosevelt and World Order: Police Power in International Relations. 2006. 328 pp.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+Kazakhstan is the largest wolf in the world, 90,000, 60,000 Canada, and a larger. fall the 2,000 animalâs the same Kazakhstani wolfâs antelope, 1.5 150,000, Chinese, medicine. number Kazakhstan. Now, antelopeâs habitations the and livestock. the spring, remote, to and mammals.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+Eudyptes schlegeli
+Answer:

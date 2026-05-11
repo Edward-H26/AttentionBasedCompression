@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who is older, Annie Morton or Terry Richardson?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Annie Morton]
+Annie Morton (born October 8, 1970) an American model Pennsylvania.  She magazines. She Annie Leibovitz; Richardson, modeled Bazaar", Secret. vegetarian, healthcare. She
+
+[DOC 2 | id=doc_gold_1 | title=Terry Richardson]
+Terrence "Uncle Terry" Richardson (born August 14, 1965) is an American fashion and photographer Jacobs, Aldo, Sisley, Yves Saint others.  He done such "Rolling "GQ", "Vogue", "Vanity "Harper's Bazaar", "Vice".
+
+[DOC 3 | id=doc_2 | title=2009–10 VCU Rams men's basketball team]
+The 2009 VCU men's team represented 2009–10 season.  head Shaka VCU. their C. Siegel Center. the 27–9, 11–7 CAA the 2010 CAA Men's Tournament. 2010 Invitational.
+
+[DOC 4 | id=doc_3 | title=Gervais Raoul Lufbery]
+Gervais Ra Lufbery (March 14, 1885 – 19, 1918) was a and American pilot and in World I. Because he the Force, and United World I, is listed alternately a ace or an American ace.  Officially, but of his 17 victories came in units.
+
+[DOC 5 | id=doc_4 | title=Gerald R. Ford Freeway]
+The Gerald R. Ford Freeway refers to Interstate Highways named for former President Gerald R. Ford in Omaha (where he was born) and Michigan (where he grew up and was a Congressman):
+Answer:

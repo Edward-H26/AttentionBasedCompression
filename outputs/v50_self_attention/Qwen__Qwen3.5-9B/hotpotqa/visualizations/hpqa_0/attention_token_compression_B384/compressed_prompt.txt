@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Were Scott Derrickson and Ed Wood of the same nationality?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Scott Derrickson]
+Scott Derrickson (born July 16, 1966) is an American director, screenwriter and producer.  He lives in Los Angeles, California.  He is best known for directing horror films such as "Sinister", "The Exorcism of Emily Rose", and "Deliver Us From Evil", as well as the 2016 Marvel Cinematic Universe installment, "Doctor Strange."
+
+[DOC 2 | id=doc_gold_1 | title=Ed Wood]
+Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.
+
+[DOC 3 | id=doc_2 | title=Matt Busby]
+Sir Alexander Matthew Busby, CBE, KCSG (26 May 1909 – 20 January 1994) was a Scottish football player and manager, who managed Manchester United between 1945 and 1969 and again for the second half the 1970–71 season.  He is widely regarded as one of the greatest managers of all time.  His managerial records and longevity at the helm of Manchester United are surpassed only by Sir Alex Ferguson.
+
+[DOC 4 | id=doc_3 | title=Neosho State Fishing Lake]
+Neosho State Fishing Lake, also known as Lake McKinley is located in the state of Kansas.  Located mi north on highway Rd from city Parsons, Kansas, USA. Construction this lake completed 1927. acre public Fishing, popular activities. park toilets hydrant. Below McKinley dam youth pond anglers age 15 under when with an accompanying adult. operated Kansas Department Wildlife Parks.
+
+[DOC 5 | id=doc_4 | title=Office of Population Affairs]
+The Office of Population (OPA), a part the United States Department Health and Services within the serves focal advise Secretary and Assistant Health on a wide range reproductive health topics, including adolescent pregnancy, family planning, sterilization, as as population issues.  Created Act Congress 24. 1970), Population under (DASPA), three component offices responsible oversight program functions: Family Planning, Adolescent Pregnancy Research Evaluation.
+Answer:

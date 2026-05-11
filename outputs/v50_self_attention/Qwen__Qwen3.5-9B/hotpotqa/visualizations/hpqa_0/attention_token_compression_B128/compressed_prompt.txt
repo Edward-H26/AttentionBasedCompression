@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Were Scott Derrickson and Ed Wood of the same nationality?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Scott Derrickson]
+Scott Derrickson (born July 1966) is an American director, screenwriter and producer. He lives Los Angeles, California. best known directing horror films "Sinister", as 2016 Marvel
+
+[DOC 2 | id=doc_gold_1 | title=Ed Wood]
+Edward Davis Wood Jr. (October 10, 1924 – December 10, 1978) was an American filmmaker, actor, writer, producer, and director.
+
+[DOC 3 | id=doc_2 | title=Matt Busby]
+Sir Alexander Matthew Bus 1994) Scottish football 1969 the 1970–71
+
+[DOC 4 | id=doc_3 | title=Neosho State Fishing Lake]
+Neosho State Lake is located state of Kansas. Parsons, USA. age Kansas
+
+[DOC 5 | id=doc_4 | title=Office of Population Affairs]
+The Office of Population United States the advise reproductive adolescent sterilization, as 24.
+Answer:

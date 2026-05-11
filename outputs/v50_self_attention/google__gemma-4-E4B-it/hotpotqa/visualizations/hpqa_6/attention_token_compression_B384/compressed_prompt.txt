@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Eenasul Fateh]
+Eenasul Fateh (Bengali: ঈনাসুল ফাতেহ ; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant.
+
+[DOC 2 | id=doc_gold_1 | title=Management consulting]
+Management consulting is the practice of helping organizations to improve their performance, operating primarily through the analysis organizational problems and development plans improvement.  Organizations the services management consultants for number of reasons, objective) advice and access the consultants' specialized expertise.
+
+[DOC 3 | id=doc_2 | title=Snoecks]
+Snoecks is a Belgian magazine. magazine focuses developments arts, photography Anton Corbijn, Mueck, Serrano.
+
+[DOC 4 | id=doc_3 | title=P'ent'ay]
+P'ent' (from Amharic: , also transliterated Pentay or Pente) is an language term for Christian of Protestant denomination, widely used Ethiopia Eritreans abroad.  The term was coined 1960s pejorative churches that believed Pentecostal experience.  Today, used describe Protestant Christians who are members of Ethiopian churches.  The term "P'ent'ay" a shortening the word "Pentecostal"; however, referring all Protestant Christians whether actual not.  Some Orthodox will apply term the Catholic population Ethiopia.  The equivalent rendition languages Evangelicals. Evangelical denominations Ethiopia are: the Life); Yesus Jesus), Gospel) (meaning foundation") Mennonite.  Some P'ent'ay communities Yesus - been influenced Orthodox Church, ...
+
+[DOC 5 | id=doc_4 | title=Mikhail Gorbachev]
+Mikhail Sergeyevich Gorbachev, ( ; Russian: ; ] born 2 1931) is a former Soviet statesman.  He was the eighth last leader Soviet Union, General Secretary Communist of the 1985 1991.  He was the country's head state 1988 1991 (titled Chairman Presidium the Soviet 1988 1989, Chairman from 1989 1990, and Soviet Union]] from 1990 to 1991).
+Answer:

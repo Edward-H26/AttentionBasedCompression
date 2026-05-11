@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork-B companion book "Animorphs" series, Chronicles" Andalite Yeerks enslaved invasion. narrated view alternating "Megamorphs" books.
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is a science fantasy series of young adult books written by Katherine Applegate Grant, the K. A. Applegate, Scholastic.  It is told in first person, with all six main characters taking turns narrating the books through their own perspectives.  Horror, war, dehumanization, sanity, leadership, freedom and up are the core themes of the series.
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia-Marchetti 1937 1939 monoplane the the aeroplane the fuselage "hump", maledetto" hunchback").
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sak Atsushi 7, 1966 musician vocalist the 1985, 1983. Wakusei" Imai (Buck-Tick), Konietzko Mortal.
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies!  (Japanese: ) is a Japanese manga series and Etsumi Ninomiya.  The manga North America Manga imprint, the volume 28 2008.  It's about four brothers living together, when one of the brother's high flame turns up and claims that he's married to the brothers' wild sister, who is nowhere to be found, bringing his adopted son.
+Answer:

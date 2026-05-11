@@ -1,0 +1,12 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Were Scott Derrickson and Ed Wood of the same nationality?
+Contexts:
+Derrickson
+ 1966 director producer. Los Angeles. Exorcism Strange.
+. filmmaker actor.
+ Busby
+ Manchester United 1945 1969. Alex Ferguson.
+ State Fishing Lake
+. 5 59 4 40th Parsons. 1927. 92. 124 public acres. Fishing camping picnicking. shelter house fishing piers picnic tables barbecue grills toilets hydrant. youth fishing pond. Kansas Department Wildlife Parks.
+ Population Affairs
+Office Population Affairs Assistant Secretary reproductive health pregnancy family planning sterilization. Act 1970 91-572. 1504. Family Planning Adolescent Pregnancy Research Evaluation.
+Answer:

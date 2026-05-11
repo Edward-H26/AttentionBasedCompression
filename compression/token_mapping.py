@@ -112,23 +112,11 @@ def tokenize_segments(
     if use_chat_template and hasattr(tokenizer, "apply_chat_template"):
         body_text = "".join(seg.text for seg in segments)
         messages = [{"role": "user", "content": body_text}]
-        try:
-            wrapped_ids = tokenizer.apply_chat_template(
-                messages,
-                tokenize=True,
-                add_generation_prompt=True,
-                **chat_template_kwargs,
-            )
-        except TypeError:
-            wrapped_ids = tokenizer.apply_chat_template(
-                messages,
-                tokenize=True,
-                add_generation_prompt=True,
-            )
-        if isinstance(wrapped_ids, torch.Tensor):
-            wrapped_ids = wrapped_ids.tolist()
-            if wrapped_ids and isinstance(wrapped_ids[0], list):
-                wrapped_ids = wrapped_ids[0]
+        from compression.utils import apply_chat_template_to_ids
+        wrapped_ids = apply_chat_template_to_ids(
+            tokenizer, messages, add_generation_prompt=True,
+            extra_kwargs=chat_template_kwargs,
+        )
 
         body_set = set()
         body_remaining = list(body_token_ids)
@@ -223,6 +211,3 @@ def validate_causal_order(prompt: TokenizedPrompt) -> None:
         )
 
 
-def query_question_standalone(tokenizer, question: str) -> list[int]:
-    """Return the standalone tokenization of the question for query identity checks."""
-    return tokenizer.encode(question, add_special_tokens=False)

@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Was Abraham Lincoln the sixteenth President of the United States?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+ end of career Faraday proposed electromagnetic forces extended into empty space around conductor. idea rejected by fellow scientists Faraday not live to see idea eventually accepted. Faraday's concept of lines of flux from charged bodies and magnets provided visualize electric and magnetic fields. mental model crucial to successful development of electromechanical devices dominated engineering and industry for remainder of 19th century.
+ [DOC 2| id=doc_gold | title=Wikipedia]
+ * "If you cause your view. to be acknowledged by scientific men; do great service to science. If get them to say yes or no to your conclusions help to clear future progress. believe some hesitate because not like thoughts disturbed. " From Life and Letters, 2:389.
+ [DOC 3 | id=doc_2 | title=Wikipedia]
+ * Holmes, James R. Theodore Roosevelt and World Order: Police Power in International Relations. 2006. 328 pp.
+ [DOC 4 | id=doc_3 | title=Wikipedia]
+ Kazakhstan thought largest wolf population of nation world with 90,000, versus some 60,000 for Canada, three and a half times larger. Since fall of Soviet Union wolf hunting decreased in profit. About 2,000 killed yearly for $40 bounty animalâs numbers risen sharply. poachers reduced Kazakhstani wolfâs main prey species, saiga antelope, from 1. 5 million to perhaps 150,000, selling horns to Chinese use in traditional medicine. great number of saiga accounted for large number of wolves in Kazakhstan. Now after antelopeâs decline wolves encroach upon human habitations in Winter attack livestock.spring they go back remote lightly wooded Amangeldy Hills reproduce feed small mammals.
+ [DOC 5  id=doc_4  title=Wikipedia]
+ Eudyptes schlegeli
+Answer:

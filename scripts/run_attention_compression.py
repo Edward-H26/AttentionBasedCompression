@@ -11,27 +11,22 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 if str(REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(REPO_ROOT))
 
+import os
+
+from compression.utils import load_dotenv_into_environ
+load_dotenv_into_environ(REPO_ROOT)
+
 from compression.benchmark_adapter import adapt_iterable
 from compression.config import load_config
 from compression.data_types import RAGExample
 from compression.orchestrator import run_pipeline
-
-
-def _read_jsonl(path: Path) -> list[dict]:
-    rows: list[dict] = []
-    with open(path, "r", encoding="utf-8") as fh:
-        for line in fh:
-            line = line.strip()
-            if not line:
-                continue
-            rows.append(json.loads(line))
-    return rows
+from compression.utils import read_jsonl
 
 
 def _load_examples(dataset_arg: str, top_k: int) -> list[RAGExample]:
     p = Path(dataset_arg)
     if p.exists():
-        rows = _read_jsonl(p) if p.suffix == ".jsonl" else json.loads(p.read_text())
+        rows = read_jsonl(p) if p.suffix == ".jsonl" else json.loads(p.read_text())
         if isinstance(rows, dict):
             rows = rows.get("data", []) or rows.get("examples", [])
     else:
@@ -67,12 +62,21 @@ def _verify_environment() -> None:
 def main() -> int:
     parser = argparse.ArgumentParser(description="ProphetKV-inspired attention prompt compression for RAG.")
     parser.add_argument("--config", required=True, help="Path to YAML config.")
-    parser.add_argument("--dataset", action="append", required=True, help="Dataset name or path; can be specified multiple times.")
-    parser.add_argument("--model", action="append", help="Override model IDs from config.")
+    parser.add_argument("--dataset", action="append", required=True,
+                        help="Dataset name or path; can be specified multiple times.")
+    parser.add_argument("--model", action="append",
+                        help="Override generation model IDs from config (repeatable).")
+    parser.add_argument("--scoring-model", help="Override scoring_model_id (small local model).")
+    parser.add_argument("--backend", choices=["local", "hf_inference_api"],
+                        help="Override generation.backend.")
+    parser.add_argument("--max-new-tokens", type=int, help="Override generation.max_new_tokens.")
     parser.add_argument("--budgets", nargs="+", type=int, help="Override budget list.")
     parser.add_argument("--raw-top-k", type=int, help="Override raw_top_k.")
     parser.add_argument("--output-dir", help="Override output directory.")
-    parser.add_argument("--skip-env-check", action="store_true", help="Skip transformers/HF auth checks.")
+    parser.add_argument("--skip-env-check", action="store_true",
+                        help="Skip transformers/HF auth checks.")
+    parser.add_argument("--dry-run", action="store_true",
+                        help="Print resolved config and exit without running.")
     args = parser.parse_args()
 
     if not args.skip_env_check:
@@ -81,12 +85,30 @@ def main() -> int:
     config = load_config(args.config)
     if args.model:
         config.models = list(args.model)
+    if args.scoring_model:
+        config.scoring_model_id = args.scoring_model
+    if args.backend:
+        config.generation.backend = args.backend
+    if args.max_new_tokens is not None:
+        config.generation.max_new_tokens = args.max_new_tokens
     if args.budgets:
         config.budgets = list(args.budgets)
     if args.raw_top_k is not None:
         config.raw_top_k = args.raw_top_k
     output_root = Path(args.output_dir) if args.output_dir else Path(config.logging.output_dir)
     output_root.mkdir(parents=True, exist_ok=True)
+
+    if args.dry_run:
+        print("Resolved config:")
+        print(f"  models             = {config.models}")
+        print(f"  scoring_model_id   = {config.scoring_model_id}")
+        print(f"  generation.backend = {config.generation.backend}")
+        print(f"  budgets            = {config.budgets}")
+        print(f"  raw_top_k          = {config.raw_top_k}")
+        print(f"  max_new_tokens     = {config.generation.max_new_tokens}")
+        print(f"  datasets           = {args.dataset}")
+        print(f"  output_dir         = {output_root}")
+        return 0
 
     examples_by_dataset: dict[str, list[RAGExample]] = {}
     for ds in args.dataset:

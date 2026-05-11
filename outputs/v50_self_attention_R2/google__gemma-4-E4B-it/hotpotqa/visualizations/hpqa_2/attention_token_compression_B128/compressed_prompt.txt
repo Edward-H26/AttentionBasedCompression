@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork- companion book "Animorphs" the
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is science fantasy series of young adult books first person, core
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia- a a wood-and-metal 1939 the best-known its
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sakurai 1966 a musician singer-songwriter. vocalist rock band Buck-Tick 1985, drummer 1983. the 2004 a member of (KMFDM) 2015, formed The
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies!  (Japanese: 毎日晴天! a manga series Etsumi  The 28 2008. about brothers married wild sister, who to be found, bringing adopted son.
+Answer:

@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are Local H and For Against both from the United States?
+Contexts:
+[DOC 1 id_gold_0 title=Local H
+ American rock band formed Scott Lucas bassist Matt Garcia drummer Joe Daniels John Sparkman Zion Illinois 1987. members met high school 1987 founded Local H years.
+ [DOC 2 id_gold_1 title=For Against
+ United States post-punk/dream pop band Lincoln Nebraska. lineup shuffles produced material 1984.
+ 3 id_2 title=Beat Happening/Screaming Trees
+ EP collaboration Olympia Washington Screaming Trees Ellensburg Washington. released Homestead Records 1988 reissued "Crashing Through" 2002. journal Kurt Cobain letter Mark Lanegan "Polly Pereguin" favorite pop song 1980s.
+ 4 id=doc_3 title=Shawnee State Fishing Lake
+ eight miles northwest Topeka Kansas northern Shawnee County Kansas. confused Lake Shawnee. 135 acre maximum depth 25 ft. manmade freshwater lake constructed late 1960s. widest dam south end. reached. asphalted road southeast corner. north 94th Street west side Humphrey Road.
+[DOC 5 id=doc_4 title=Real estate benchmarking
+ Real benchmarking is standard measurement financial characteristics real estate investment property. refers comparison potential investment properties against predetermined framework measurement. narrow refers specific estate indicators properties.
+Answer:

@@ -1,0 +1,67 @@
+{
+  "models": {
+    "meta-llama/Llama-3.1-8B-Instruct": {
+      "natural_questions": {
+        "completed": 20,
+        "failed": 0
+      },
+      "hotpotqa": {
+        "completed": 20,
+        "failed": 0
+      }
+    },
+    "Qwen/Qwen3.5-9B": {
+      "natural_questions": {
+        "completed": 20,
+        "failed": 0
+      },
+      "hotpotqa": {
+        "completed": 20,
+        "failed": 0
+      }
+    },
+    "google/gemma-4-E4B-it": {
+      "natural_questions": {
+        "completed": 20,
+        "failed": 0
+      },
+      "hotpotqa": {
+        "completed": 20,
+        "failed": 0
+      }
+    }
+  },
+  "generation_backend": "local",
+  "failure_tracker": {
+    "meta-llama/Llama-3.1-8B-Instruct::natural_questions": {
+      "total_attempted": 20,
+      "failures": 0,
+      "rate": 0.0
+    },
+    "meta-llama/Llama-3.1-8B-Instruct::hotpotqa": {
+      "total_attempted": 20,
+      "failures": 0,
+      "rate": 0.0
+    },
+    "Qwen/Qwen3.5-9B::natural_questions": {
+      "total_attempted": 20,
+      "failures": 0,
+      "rate": 0.0
+    },
+    "Qwen/Qwen3.5-9B::hotpotqa": {
+      "total_attempted": 20,
+      "failures": 0,
+      "rate": 0.0
+    },
+    "google/gemma-4-E4B-it::natural_questions": {
+      "total_attempted": 20,
+      "failures": 0,
+      "rate": 0.0
+    },
+    "google/gemma-4-E4B-it::hotpotqa": {
+      "total_attempted": 20,
+      "failures": 0,
+      "rate": 0.0
+    }
+  }
+}

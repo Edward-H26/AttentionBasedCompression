@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Did his mother die of pneumonia?
+Contexts:
+1 id_gold title=Wikipedia
+ few people influenced Lincolnâs moral intellectual development. no teacher mentor church peer Lincoln intellectual development. Lacking formal education shaped by memory passion reading learning. reading beliefs. Guelzo pg. 20. Miller pg. 57-59 reading study Bible integral intellectual roots.
+ 2 id=doc_1 title=Wikipedia
+ Scherr, Arthur. "James Monroe Presidency 'Foreign Influence Virginia Ratifying Convention (1788) to Jefferson's Election (1801). Mid-America 2002 84(1-3): 145-206. ISSN 0026-2927. Monroe concern foreign influence presidency. alarmed Spanish diplomat Diego de Gardoqui Mississippi River commerce. saw Spain overinfluencing republic loss Southwest dominance Northeast. faith strong presidency checks balances. 1790s fretted George Washington influenced Hamilton. opposed Jay Treaty humiliated support revolutionary France. saw foreign Federalist elements Quasi War 1798-1800 efforts keep Thomas Jefferson presidency 1801. considered Virginia militia force outcome.
+ [DOC 3 id=doc_2 title=Wikipedia
+Grant confronted apathetic Northern public KKK factional Republican party. charged order equality South without powers Lincoln Johnson.
+ 4
+ Agassi Joseph (1971) Faraday Natural Philosopher Chicago University Chicago Press.
+ 5
+ Faraday signature
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Laleli Mosque]
+The Laleli Mosque (Turkish: ) is Ottoman mosque located in Laleli, Fatih, Istanbul,
+
+[DOC 2 | id=doc_gold_1 | title=Esma Sultan Mansion]
+The Esma Sultan Mansion (Turkish: "Esma yalı waterside at Bosphorus in Ortaköy neighborhood of Istanbul, Turkey and Esma a redeveloped.
+
+[DOC 3 | id=doc_2 | title=Jon St. Andre]
+Jon St. Andre (born 8, 1939 in Ishpeming, Michigan) is an American former ski jumper who competed in the 1960 Olympics.
+
+[DOC 4 | id=doc_3 | title=Hayden (musician)]
+Paul Hayden Desser (born 12, 1971) Hayden, is Canadian singer-songwriter from Thornhill, Ontario.
+
+[DOC 5 | id=doc_4 | title=Parma Airport]
+Parma Airport ( IATA: ICAO: Parma, of 1991. Verdi" Giuseppe Verdi.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork- companion book "Animorphs" series, continuity series, place Chronicles". story enslaved Hork-Bajir, world invasion.  Jara books.
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is a science fantasy series of young adult books written by Katherine Applegate the K.  It told in first person, with six characters taking turns narrating books through perspectives.  Horror, core themes series.
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia- a three-engined bomber a wood-and-metal structure.  Originally aircraft, 1937 1939 low-wing records, bomber world. the torpedo bomber the best-known aeroplane was "hump", its nicknamed hunchback").
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sakurai (櫻井 敦司 , Sakurai Atsushi , born March 7, 1966 in Fujioka, Gunma) is a Japanese musician and singer-songwriter.  He has been the vocalist of the rock band Buck-Tick since 1985, previously being their drummer from 1983.  He released the solo album "Ai no Wakusei" in 2004 and was also a member of Schwein alongside Hisashi Imai (Buck-Tick), Sascha Konietzko (KMFDM) and Raymond Watts.  In 2015, he formed a solo project called The Mortal.
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies!  (Japanese: 毎日晴天!  , Hepburn: Mainichi Seiten! )  is a Japanese manga series written by Akira Sugano and illustrated by Etsumi Ninomiya.  The manga is licensed in North America by Digital Manga Publishing under its Juné imprint, which released the first volume on 28 August 2008.  It's about four brothers living together, when one of the brother's old high school flame turns up and claims that he's married to the brothers' wild older sister, who is nowhere to be found, bringing his adopted son.
+Answer:

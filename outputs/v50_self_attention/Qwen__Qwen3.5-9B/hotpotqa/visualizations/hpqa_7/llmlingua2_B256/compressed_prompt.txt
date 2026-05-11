@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The arena where the Lewiston Maineiacs played their home games can seat how many people?
+Contexts:
+1 id_gold_0 title=Androscoggin Bank Colisée
+ Central Maine Civic Center Lewiston Colisee (3,677 seated) multi-purpose arena Lewiston Maine opened 1958. 1965 World Heavyweight Title fight Muhammed Ali Sonny Liston.
+ 2_gold_1 title=Lewiston Maineiacs
+ Lewiston Maineiacs junior ice team Quebec Major Junior Hockey League Lewiston Maine. home games Androscoggin Bank Colisée. second QMJHL team United States only full season. won President's Cup 2007.
+ 3 id_2 title Sauvage (aviator
+ Sergent Paul Sauvage French World War I flying ace eight six unconfirmed aerial victories. Nieuport Escadrille 65 first victory 16 July 1916. youngest French ace October death anti fire January 7 1917.
+ 4_3 title=Joshua Parlby
+ 1855 Longton Staffordshire English football manager managed Manchester City 1890s.
+ 5 id_4 title=Catharina Felser
+ October 2 1982 German race car driver Siegburg North Rhine-Westphalia. career karting 1997 Austrian Formula Ford 2000. race German Formula Ford. 2001, German Formula BMW.
+Answer:

@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 id=doc_gold_0 title=The Hork-Bajir Chronicles]
+ second companion book to "Animorphs" series written by K. A. Applegate. before book #23 "The Pretender", events between "The Ellimist Chronicles" and Andalite Chronicles". book introduced by Tobias valley free Hork-Bajir Jara Hamee story Yeerks enslaved Hork-Bajir Aldrea Andalite Dak Hamee Hork-Bajir save world from invasion. story narrated from points of view of Aldrea, Dak Hamee Esplin 9466 similar to "Megamorphs" books.
+ [DOC 2  id=doc_gold_1 title=Animorphs]
+ Animorphs science fantasy series young adult books by Katherine Applegate husband Michael Grant K. A. Applegate published by Scholastic. told in first person six main characters narrating perspectives. Horror war dehumanization sanity morality innocence leadership freedom growing up core themes.
+ [DOC 3  id=doc_2 title=Savoia-Marchetti SM. 79
+ Savoia-Marchetti SM. 79 "Sparviero" (Italian sparrowhawk) three-engined Italian medium bomber wood-and-metal structure. designed fast passenger aircraft 1937 1939 set 26 world records fastest medium bomber world. saw action during Spanish Civil War flew on fronts Italy during World War II.achieved success torpedo bomber Mediterranean best-known Italian aeroplane war. recognizable due distinctive fuselage dorsal "hump", liked by crews nicknamed "il gobbo maledetto" ("damned hunchback").
+ [DOC 4  id=doc_3 title=Atsushi Sakurai
+ born March 7, 1966 Fujioka, Gunma Japanese musician singer-songwriter. vocalist rock band Buck-Tick since 1985 previously drummer from 1983. released solo album "Ai no Wakusei" 2004 member Schwein Hisashi Imai (Buck-Tick), Sascha Konietzko (KMFDM) Raymond Watts. 2015, formed solo project The Mortal.
+ [DOC 5  id=doc_4 title=Clear Skies!
+ (Japanese: 毎日晴天! Hepburn Mainichi Seiten! Japanese manga series written Akira Sugano illustrated Etsumi Ninomiya. licensed North America Digital Manga Publishing Juné imprint released first volume 28 August 2008. four brothers living old high school flame claims married to wild older sister adopted son.
+Answer:

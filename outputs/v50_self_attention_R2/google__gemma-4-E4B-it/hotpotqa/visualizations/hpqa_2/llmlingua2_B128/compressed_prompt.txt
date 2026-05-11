@@ -1,0 +1,11 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+1 Hork-Bajir Chronicles
+ second. Applegate. Ellimist. Tobias Hork-Bajir Yeerks Hork-Bajir Aldrea. Aldrea Hamee Esplin.
+ 2
+ Grant. Scholastic. Horror war dehumanization sanity morality innocence leadership freedom.
+-Marchetti. 79
+. bomber. records fastest. Spanish Civil War World.torpedo bomber Mediterranean-known Italian aeroplane. fuselage.
+ 1966 Fujioka musician. vocalist Buck-Tick 1985 drummer 1983. album 2004 member. Mortal.
+ Akira Sugano Etsumi Ninomiya. Digital Manga August 2008. brothers.
+Answer:

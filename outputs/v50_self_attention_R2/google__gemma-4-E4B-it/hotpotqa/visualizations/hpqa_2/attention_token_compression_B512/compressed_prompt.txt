@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork- Chronicles is second companion book to the "Animorphs" series, written  With continuity series, it takes place before events told story occur between and Andalite Chronicles". Tobias, the Jara story how Yeerks enslaved Hork-Bajir, Aldrea, tried save world invasion. Hamee's narrated view Hamee, alternating
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is a science fantasy series of young adult books written by Katherine Applegate and husband Michael Grant, writing together under the name K. A. Applegate, published Scholastic.  It told in first person, with all six main characters taking turns narrating the books through own perspectives.  Horror, war, dehumanization, sanity, morality, leadership, freedom and up are the core themes of series.
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia- a three-engined medium bomber with a wood-and-metal structure.  Originally passenger aircraft, 1937 1939 low-wing set 26 world records, qualifying it fastest medium bomber world. action the Spanish flew fronts Italy involved World achieved success torpedo bomber the Mediterranean theater, became best-known Italian aeroplane of war. was easily recognizable distinctive fuselage dorsal "hump", well liked its crews, nicknamed it "il gobbo maledetto" ("damned hunchback").
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sakurai (櫻井 敦司 , Sakurai Atsushi , born March 7, 1966 in Fujioka, Gunma) is a Japanese musician and singer-songwriter.  He has been the vocalist of the rock band Buck-Tick since 1985, previously being their drummer from 1983.  He released the solo album "Ai no Wakusei" in 2004 and was also a member of Schwein alongside Hisashi Imai (Buck-Tick), Sascha Konietzko (KMFDM) and Raymond Watts.  In 2015, he formed a solo project called The Mortal.
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies!  (Japanese: 毎日晴天!  , Hepburn: Mainichi Seiten! )  is a Japanese manga series written by Akira Sugano and illustrated by Etsumi Ninomiya.  The manga is licensed in North America by Digital Manga Publishing under its Juné imprint, which released the first volume on 28 August 2008.  It's about four brothers living together, when one of the brother's old high school flame turns up and claims that he's married to the brothers' wild older sister, who is nowhere to be found, bringing his adopted son.
+Answer:

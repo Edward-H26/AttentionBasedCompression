@@ -92,51 +92,169 @@ def save_zoom_heatmap(
     plt.close(fig)
 
 
-def save_word_overlay_html(
+def save_word_overlay_text(
     token_records: list[TokenRecord],
     word_units: list[WordUnit],
     selection: SelectionResult,
     output_path: Path,
     title: str = "Compressed context overlay",
+    *,
+    question: Optional[str] = None,
+    gold_answers: Optional[list[str]] = None,
+    prediction: Optional[str] = None,
+    em: Optional[float] = None,
+    f1: Optional[float] = None,
+    model_id: Optional[str] = None,
+    dataset: Optional[str] = None,
 ) -> None:
-    units_by_id = {u.unit_id: u for u in word_units}
+    """Plain-text deletion overlay (no HTML).
+
+    Top of the file includes a verifiable header:
+      - Question
+      - Gold answer(s)
+      - Prediction (what the generator output)
+      - EM / F1 score
+      - Model id, dataset, method, budget
+    Then per-chunk word-by-word kept (plain) vs dropped (markdown `~~strike~~`)
+    rendering. Drops are also valid markdown so the file renders cleanly in
+    any markdown viewer.
+    """
     chunks: dict[str, list[WordUnit]] = {}
     for u in word_units:
         chunks.setdefault(u.chunk_id, []).append(u)
     for cid in chunks:
         chunks[cid].sort(key=lambda u: min(u.token_indices))
 
-    parts: list[str] = []
-    parts.append("<!doctype html>")
-    parts.append("<html><head><meta charset='utf-8'>")
-    parts.append(f"<title>{html.escape(title)}</title>")
-    parts.append("<style>")
-    parts.append("body{font-family:ui-monospace,Menlo,monospace;line-height:1.5;padding:1.5rem;max-width:1100px;margin:auto;}")
-    parts.append(".kept{background:#d6f5d6;color:#0a3d0a;padding:0 1px;}")
-    parts.append(".dropped{color:#aaa;text-decoration:line-through;padding:0 1px;}")
-    parts.append(".meta{font-weight:600;color:#444;background:#f2f2f2;padding:.25rem .5rem;border-radius:4px;margin:.5rem 0 .25rem 0;display:inline-block;}")
-    parts.append(".dropped-chunk{opacity:.4;border:1px dashed #999;padding:.5rem;margin:.5rem 0;}")
-    parts.append(".chunk{margin:.75rem 0;padding:.5rem;border-left:3px solid #88a;}")
-    parts.append("h1{font-size:1.1rem;}")
-    parts.append("</style></head><body>")
-    parts.append(f"<h1>{html.escape(title)} — budget B={selection.budget}, method={html.escape(selection.method)}</h1>")
-    parts.append(f"<p>Dropped chunks: {len(selection.dropped_chunks)}; retained chunks: {len(selection.retained_chunks)}.</p>")
+    lines: list[str] = []
+    lines.append(f"# {title}")
+    lines.append("")
+    # Verification header — lets a reader cross-check the compression
+    # decisions against the question and the generated answer.
+    if question is not None or gold_answers is not None or prediction is not None:
+        lines.append("## Verification")
+        if question is not None:
+            lines.append(f"- **Question:** {question}")
+        if gold_answers:
+            gold_str = ", ".join(repr(a) for a in gold_answers)
+            lines.append(f"- **Gold answer(s):** {gold_str}")
+        if prediction is not None:
+            lines.append(f"- **Prediction:** {prediction!r}")
+        if em is not None or f1 is not None:
+            em_str = f"{em*100:.0f}%" if em is not None else "—"
+            f1_str = f"{f1*100:.0f}%" if f1 is not None else "—"
+            lines.append(f"- **EM / F1:** {em_str} / {f1_str}")
+        if model_id or dataset:
+            lines.append(f"- **Model / dataset:** {model_id or '—'} / {dataset or '—'}")
+        lines.append("")
+    lines.append(f"_method=`{selection.method}`, budget B={selection.budget}, "
+                 f"dropped_chunks={len(selection.dropped_chunks)}, "
+                 f"retained_chunks={len(selection.retained_chunks)}_  ")
+    lines.append("")
+    lines.append("## Compressed context (kept words plain, dropped words `~~struck~~`)")
+    lines.append("")
 
     for chunk_id, units in chunks.items():
         is_dropped = chunk_id in selection.dropped_chunks
-        cls = "dropped-chunk" if is_dropped else "chunk"
-        parts.append(f"<div class='{cls}'>")
         rank = units[0].chunk_rank if units else "?"
-        parts.append(f"<div class='meta'>[DOC {html.escape(str(rank))} | id={html.escape(chunk_id)}]</div><br>")
+        marker = " (CHUNK DROPPED)" if is_dropped else ""
+        lines.append(f"### [DOC {rank} | id={chunk_id}]{marker}")
+        rendered: list[str] = []
         for u in units:
             kept = u.unit_id in selection.kept_word_unit_ids and not is_dropped
-            cls_unit = "kept" if kept else "dropped"
-            parts.append(f"<span class='{cls_unit}' title='score={u.score:.4f}'>{html.escape(u.text)}</span>")
-        parts.append("</div>")
+            text = u.text.strip()
+            if not text:
+                continue
+            if kept:
+                rendered.append(text)
+            else:
+                rendered.append(f"~~{text}~~")
+        lines.append(" ".join(rendered))
+        lines.append("")
 
-    parts.append("</body></html>")
     _ensure_dir(output_path.parent)
-    output_path.write_text("\n".join(parts), encoding="utf-8")
+    output_path.write_text("\n".join(lines), encoding="utf-8")
+
+
+
+
+def save_word_overlay_png(
+    token_records: list[TokenRecord],
+    word_units: list[WordUnit],
+    selection: SelectionResult,
+    output_path: Path,
+    title: str = "Compressed context overlay",
+    max_chunks: int = 5,
+    max_words_per_chunk: int = 80,
+) -> None:
+    """PNG overlay: kept words colored by attention score, dropped words faded.
+
+    Useful for inline display in notebooks. Uses matplotlib only; never emits HTML.
+    Layout: one row per chunk, words flowed left-to-right with wrapping.
+    """
+    try:
+        import matplotlib
+        matplotlib.use("Agg")
+        import matplotlib.pyplot as plt
+    except ImportError:
+        return
+
+    chunks: dict[str, list[WordUnit]] = {}
+    for u in word_units:
+        chunks.setdefault(u.chunk_id, []).append(u)
+    for cid in chunks:
+        chunks[cid].sort(key=lambda u: min(u.token_indices))
+    chunk_ids = list(chunks.keys())[:max_chunks]
+    if not chunk_ids:
+        return
+
+    # color scale: per-chunk min-max of unit scores (kept words). Dropped words greyed out.
+    fig_height = 0.6 + 1.4 * len(chunk_ids)
+    fig, ax = plt.subplots(figsize=(11, fig_height))
+    ax.set_xlim(0, 1)
+    ax.set_ylim(0, len(chunk_ids))
+    ax.invert_yaxis()
+    ax.axis("off")
+    ax.set_title(title, fontsize=10, loc="left")
+
+    for row, cid in enumerate(chunk_ids):
+        units = chunks[cid][:max_words_per_chunk]
+        is_chunk_dropped = cid in selection.dropped_chunks
+        rank = units[0].chunk_rank if units else "?"
+        header = f"[DOC {rank} | id={cid}]" + (" (DROPPED)" if is_chunk_dropped else "")
+        ax.text(0, row + 0.05, header, fontsize=8, fontweight="bold", color="#555")
+        scores = [u.score for u in units]
+        if scores:
+            lo, hi = min(scores), max(scores)
+            rng = (hi - lo) or 1.0
+        x = 0.0
+        y = row + 0.45
+        line_h = 0.28
+        for u in units:
+            text = u.text.strip()
+            if not text:
+                continue
+            kept = (u.unit_id in selection.kept_word_unit_ids) and (not is_chunk_dropped)
+            # rough word width estimate (axes coords)
+            w = max(0.012, 0.011 * len(text) + 0.005)
+            if x + w > 1.0:
+                x = 0.0
+                y += line_h
+                if y > row + 1.0:
+                    break
+            if kept:
+                norm = (u.score - lo) / rng
+                color = (0.05, 0.5 + 0.4 * norm, 0.05, 1.0)
+                ax.text(x, y, text, fontsize=8, color=color, family="monospace")
+            else:
+                ax.text(x, y, text, fontsize=8, color="#bbbbbb",
+                        family="monospace", alpha=0.9,
+                        path_effects=[])  # no strike on PNG; gray indicates drop
+            x += w
+
+    fig.tight_layout()
+    _ensure_dir(output_path.parent)
+    fig.savefig(output_path, dpi=120, bbox_inches="tight")
+    plt.close(fig)
 
 
 def save_chunk_allocation_chart(

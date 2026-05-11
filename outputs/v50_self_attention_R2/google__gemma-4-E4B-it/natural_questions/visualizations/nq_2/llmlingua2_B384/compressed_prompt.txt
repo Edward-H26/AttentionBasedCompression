@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Did his mother die of pneumonia?
+Contexts:
+[DOC 1  id=doc_gold title=Wikipedia]
+ few people directly influenced Lincolnâs moral intellectual development perspectives. no teacher mentor church leader community leader peer Lincoln credit later strong influence intellectual development. Lacking formal education Lincolnâs personal philosophy shaped by retentive memory passion for reading learning. Lincolnâs reading relationships influential shaping personal beliefs. Guelzo pg. 20. Miller pg. 57-59 Lincolnâs reading study of Bible integral part of intellectual roots.
+ [DOC 2  id=doc_1 title=Wikipedia]
+ Scherr, Arthur. "James Monroe on Presidency 'Foreign Influence from Virginia Ratifying Convention (1788) to Jefferson's Election (1801). " Mid-America 2002 84(1-3): 145-206. ISSN 0026-2927. Analyzes Monroe's concern over untoward foreign influence on presidency. alarmed at Spanish diplomat Diego MarÃ­a de Gardoqui US attempt to secure opening Mississippi River to American commerce. Monroe saw Spain overinfluencing republic risked loss Southwest dominance Northeast. faith in strong presidency system of checks and balances. 1790s fretted over aging George Washington influenced by advisers Hamilton close to Britain. opposed Jay Treaty humiliated when Washington criticized for support of revolutionary France minister. saw foreign Federalist elements in genesis Quasi War of 1798-1800 efforts to keep Thomas Jefferson away from presidency in 1801. governor considered using Virginia militia to force outcome favor.
+ [DOC 3  id=doc_2 title=Wikipedia]
+Grant confronted apathetic Northern public violent KKK organizations South factional Republican party. charged bringing order equality South without armed emergency powers Lincoln Johnson.
+ [DOC 4 id=doc_3 title=Wikipedia]
+ Agassi, Joseph (1971) Faraday Natural Philosopher Chicago University of Chicago Press.
+ [DOC 5 id=doc_4 title=Wikipedia
+ Michael Faraday's signature
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Was Abraham Lincoln the sixteenth President of the United States?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+Near the end of his career Faraday proposed electromagnetic conductor. rejected fellow scientists, Faraday live eventually accepted. Faraday's dominated the remainder the 19th century.
+
+[DOC 2 | id=doc_gold | title=Wikipedia]
+* "If you would cause your view ... acknowledged scientific men; you a great service to science. you get say yes or no your conclusions the progress. do their disturbed." From and 2:389.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+*  Holmes, James R.  Theodore Roosevelt and World Order: Police Power in International Relations. 2006. 328 pp.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+Kazakhstan is the 90,000, 2,000 animalâs Kazakhstani wolfâs 150,000, number antelopeâs
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+Eudyptes schlegeli
+Answer:

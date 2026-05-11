@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are Local H and For Against both from the United States?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Local H]
+Local H is an American rock band originally formed by guitarist and vocalist Scott Lucas, bassist Matt Garcia, drummer Joe Daniels, and lead guitarist John Sparkman in Zion, Illinois in 1987.  The members all met in high school in 1987 and founded Local H three years later.
+
+[DOC 2 | id=doc_gold_1 | title=For Against]
+For Against is a United States post-punk/dream pop band from Lincoln, Nebraska.  Despite numerous lineup shuffles and some periods of dormancy, the band has produced material steadily from its 1984 inception to the present.
+
+[DOC 3 | id=doc_2 | title=Beat Happening/Screaming Trees]
+Beat Happening/Screaming is an EP and one-off collaboration between (from Olympia, Washington) and Screaming (from Ellensburg, Washington).  Records 1988, 2002. journal Kurt "Polly favorite the 1980s.
+
+[DOC 4 | id=doc_3 | title=Shawnee State Fishing Lake]
+Shawnee State is approximately eight miles northwest Topeka, Kansas, and northern Shawnee County, Kansas. sometimes confused Lake Topeka. 135 25 manmade freshwater the 1960s. widest asphalted
+
+[DOC 5 | id=doc_4 | title=Real estate benchmarking]
+Real estate benchmarking is the standard of measurement used analyze financial characteristics of a real estate investment property.  In the general sense, benchmarking refers comparison potential investment properties against predetermined framework measurement.  narrow sense, term real estate benchmarking refers the specific indicators used properties.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Did Lincoln beat John C. Breckinridge in the 1860 election?
+Contexts:
+[DOC 1 | id=doc_gold | title=Wikipedia]
+* "If you would cause view ... to acknowledged scientific men; a service science. If even them say yes no your conclusions it help clear future progress. I believe some hesitate thoughts disturbed." From Life Letters, 2:389.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+Because the Whig party was divided, candidates the Whig (Webster and Fillmore) refused combine nomination, Winfield Scott received it. Because north the south refused to unite behind Scott, won only 4 31 states, lost the election to Franklin Pierce.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+The initial party. From left to right (seated): Father Zahm, Rondon, Kermit, Cherrie, Miller, four Brazilians, Roosevelt, Fiala. Only Roosevelt, Kermit, Cherrie, Rondon and the Brazilians traveled down the River of Doubt.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* McPherson, James M., Battle Cry of Freedom: The Civil War Era (Oxford History of the United States), Oxford University Press, 1988, ISBN 0-19-503863-0.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+For his peacemaking Wilson the 1919 failed to win Senate ratification States never joined League. Republicans Cabot Lodge 1918 elections, a Paris Lodge's  The of Historians generally have Wilson's failure U.S. entry the as biggest mistake administration, and failures American presidency.  /ref>
+Answer:

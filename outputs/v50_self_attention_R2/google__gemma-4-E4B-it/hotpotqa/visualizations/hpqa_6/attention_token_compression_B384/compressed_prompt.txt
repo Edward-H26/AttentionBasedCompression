@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Eenasul Fateh]
+Eenasul Fateh (Bengali: ঈনাসুল ফাতেহ ; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant.
+
+[DOC 2 | id=doc_gold_1 | title=Management consulting]
+Management consulting is the practice helping organizations to improve their performance, operating primarily through the analysis problems development of plans improvement.  Organizations the services management consultants a of reasons, gaining external objective) advice the specialized expertise.
+
+[DOC 3 | id=doc_2 | title=Snoecks]
+Snoecks is a Belgian magazine. 550-plus-page focuses arts, Anton Mueck, Serrano.
+
+[DOC 4 | id=doc_3 | title=P'ent'ay]
+P'ent'ay (from , also transliterated Pentay or is an Amharic language term for a Christian of Protestant denomination, widely used Ethiopia among Ethiopians Eritreans living abroad.  The term was coined the late 1960s used a pejorative for churches believed the Pentecostal experience.  Today, it used describe local Protestant Christians who are members of Ethiopian churches.  The term "P'ent'ay" is a shortening the word "Pentecostal"; widely used referring all Protestant Christians whether actual Pentecostals not.  Some apply the term the population Ethiopia. equivalent rendition many Evangelicals. four major Evangelical denominations in Ethiopia the Kale (Word Lutheran; Mennonite.  Some P'ent'ay communities been influenced Orthodox represents ...
+
+[DOC 5 | id=doc_4 | title=Mikhail Gorbachev]
+Mikhail Sergeyevich Gorbachev, ( ; Russian: Михаи́л ; ] born 2 March 1931) is a former Soviet statesman.  He was the eighth last leader Soviet Union, having General Secretary Communist Party of the from 1985 until 1991. was the country's head state 1988 1991 (titled Chairman the the 1988 1989, from 1989 1990, and Soviet Union]] from 1990 1991).
+Answer:

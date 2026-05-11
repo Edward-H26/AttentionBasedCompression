@@ -26,8 +26,22 @@ class ScoringConfig:
     qwen_disable_thinking: bool = True
     query_token_policy: str = "literal_question_standalone_tokenize"
     layer_policy: str = "all_usable_layers"
+    # Restrict the layers used in score aggregation:
+    #   "all"       — use every usable layer (V1 default)
+    #   "late_half" — use only the second half of usable layers (retrieval-head bias)
+    #   "early_half" — diagnostic: use only the first half
+    layer_subset: str = "all"
     layer_aggregation: str = "mean"
+    # head_aggregation modes:
+    #   "mean"        — average over all heads (V1 default)
+    #   "max"         — take max over heads per (q, d)
+    #   "top_k_mean"  — average the top-K heads ranked by their per-(q,d) score; K = head_top_k
     head_aggregation: str = "mean"
+    head_top_k: int = 3
+    # query_aggregation modes:
+    #   "sum"  — sum over query tokens (V1 default; rewards consistent attention)
+    #   "mean" — average over query tokens
+    #   "max"  — peak attention from any single query token
     query_aggregation: str = "sum"
     min_usable_layer_fraction: float = 0.50
     per_layer_hook_aggregation: bool = True
@@ -54,6 +68,11 @@ class CompressionStageConfig:
 @dataclass
 class BaselineConfig:
     first_n: bool = True
+    # LLMLingua-2 (Pan et al. 2024). When True, the orchestrator loads the
+    # PromptCompressor once per pipeline run and evaluates it as a side-by-side
+    # baseline at every budget B. Adds ~500 MB GPU + ~1-3 s/example.
+    llmlingua2: bool = False
+    llmlingua2_model_id: str = "microsoft/llmlingua-2-xlm-roberta-large-meetingbank"
 
 
 @dataclass
@@ -64,6 +83,7 @@ class GenerationConfig:
     num_beams: int = 1
     max_new_tokens: int = 64
     strip_qwen_think_tags: bool = True
+    backend: str = "local"  # "local" or "hf_inference_api"
 
 
 @dataclass
@@ -113,10 +133,18 @@ class CompressionConfig:
     method_name: str = "attention_token_compression"
     raw_top_k: int = 10
     budgets: list[int] = field(default_factory=lambda: [128, 256, 384, 512, 768, 1024])
+    # Models that produce predictions and EM/F1 numbers. With backend="local"
+    # they are loaded onto the GPU. With backend="hf_inference_api" they are
+    # called over HTTP via huggingface_hub.InferenceClient.
     models: list[str] = field(default_factory=lambda: [
         "meta-llama/Llama-3.1-8B-Instruct",
         "Qwen/Qwen3.5-9B",
     ])
+    # Optional: when set, this (small, local) model is used for the
+    # attention-scoring forward pass instead of each model in `models`.
+    # Required when backend="hf_inference_api" because the API does not
+    # expose attention weights.
+    scoring_model_id: Optional[str] = None
     datasets: list[str] = field(default_factory=lambda: [
         "natural_questions",
         "triviaqa",

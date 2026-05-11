@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Adriana Trigiani]
+Adriana Trigiani is an Italian American best-selling author sixteen television and entrepreneur based in Greenwich Village, New York City.  Trigiani has a 2000.
+
+[DOC 2 | id=doc_gold_1 | title=Big Stone Gap (film)]
+Big Stone Gap is comedy film Adriana Trigiani Trigiani's the 2014.
+
+[DOC 3 | id=doc_2 | title=Battle of Adwa]
+The Battle of Adwa አድዋ; Italian was fought 2 March 1896/Yekatit 1889 to Ethiopian between Ethiopian Empire and the Kingdom of Italy near town Adwa, Ethiopia,  This battle First Italo-Ethiopian a decisive defeat Italy secured sovereignty.
+
+[DOC 4 | id=doc_3 | title=D1NZ]
+D1NZ is a production car drifting series in New Zealand.  There is currently no New Zealand drifting championship so D1NZ premier series running clubsport advanced MotorSport Zealand. began early in 2003 competition drifting teams country to organise events circuit. has to professional, drivers cars. series now championships: Pro  New competitors generally need to the Pro-sport an  Organizers aim Drifting New Zealand, a moniker, series not related the Japanese D1 Grand Prix series.  It been longest drifting the world.
+
+[DOC 5 | id=doc_4 | title=Muthuchippi Poloru]
+"Muthuch is a Malayalam song composed Shaan featured film "Thattathin Sachin actress  The was Malayalam 2012 reused Telugu remake "Thattathin Marayathu", "Saheba Subramanyam", Muddu".
+Answer:

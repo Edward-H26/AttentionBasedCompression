@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did Lincoln begin his political career?
+Contexts:
+[DOC 1 | id=doc_0  title=Wikipedia]
+ Philippines saw U. S. Army first time using systematic doctrine of counter-insurgency. Despite ad hoc nature of force deployed by Roosevelt Army insurgency by 1902. Over war U. S. Army Corps of Engineers built 3000 miles of roads worked education system bringing thousands of American teachers.
+ [DOC 2 | id=doc_1 | title=Wikipedia]
+ Coulomb leaves legacy as hero in geotechnical engineering for contribution to retaining wall design.
+ [DOC 3 | id=doc_2| title=Wikipedia]
+ Theodore Roosevelt, Jr. ( ; October 27 1858 January 6 1919), also known as T. R. , public as Teddy, was twenty-sixth President of United States leader of Republican Party Progressive Movement. became youngest President in United States history at age of 42. served in roles including Governor of New York, historian naturalist explorer author soldier. Roosevelt famous for personality energy vast range of interests achievements model of masculinity "cowboy" persona. last name often mispronounced Roosevelt "pronounced as spelled 'Rosavelt' three syllables first syllable 'Rose. '"
+ [DOC 4 | id=doc_gold | title=Wikipedia]
+ Engraving of Millard FillmoreIn 1828 Fillmore elected to New York State Assembly on Anti-Masonic ticket serving for one term from 1829 to 1831. later elected as Whig followed mentor Thurlow Weed party) to 23rd Congress in 1832 serving from 1833 to 1835.re-elected in 1836 to 25th Congress, 26th 27th Congresses serving from total 1833 to 1843 declining candidate for re-nomination 1842.
+ [DOC 5 | id=doc_4| title=Wikipedia]
+ * Wilson president of American Political Science Association in 1910.
+Answer:

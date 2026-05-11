@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: 2014 S/S is the debut album of a South Korean boy group that was formed by who?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=2014 S/S]
+2014 S/S is the debut album of South Korean group WINNER.  It was released on August 12, 2014 by group's record label, YG Entertainment. The members credited for writing lyrics and majority the album's songs.
+
+[DOC 2 | id=doc_gold_1 | title=Winner (band)]
+Winner (Hangul stylized WINNER, South Korean boy group formed 2013 by YG Entertainment and debuted 2014. Mino Taehyun, the 2016.
+
+[DOC 3 | id=doc_2 | title=Robert R. Hood]
+Robert R. Hood serves of CH2M. White the the Office Legislative United Department of Administration.
+
+[DOC 4 | id=doc_3 | title=Victoria Hanley]
+Victoria Hanley is The The one 2012) the Grownups For
+
+[DOC 5 | id=doc_4 | title=City of Angels (film)]
+City of Angels is Los Angeles, Wenders' Himmel in order (Dennis the immortality, the experience.
+Answer:

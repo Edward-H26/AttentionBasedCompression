@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Did Lincoln sign the National Banking Act of 1863?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The well-known Nicaraguan poet RubÃ©n DarÃ­o published in 1905 a poem entitled A Roosevelt (To Roosevelt)      which was included in Cantos de Vida y Esperanza (Songs of Life and Hope)
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+The following day about policemen Boston strike. 1,117 1,544. Russell, Coolidge had the conflict, intervened. the office, the force. 142 strikers Coolidge issued police recruited. 182â183
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+The national language of Singapore is Malay for historical reasons, and used the anthem, "Majulah Singapura". The languages Tamil. country's administration since independence. British  Singapore after implemented language medium education system, Singaporean literature. Singlish ("Singapore English"), Singlish "Speak English" campaigns.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* O'Toole, Patricia.  When Trumpets Call: Theodore Roosevelt after the White House. (2005). 494 pp.
+
+[DOC 5 | id=doc_gold | title=Wikipedia]
+* "If you would cause your view ... to be acknowledged by scientific men; you would do a great service to science. If you would even get them to say yes or no to your conclusions it would help to clear the future progress. I believe some hesitate because they do not like their thoughts disturbed." From Life and Letters, 2:389.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are Local H and For Against both from the United States?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Local H]
+Local H is an American rock band originally formed by guitarist and vocalist Scott Lucas, bassist Matt and John in Zion, Illinois in 1987.  The members all met high school 1987 and founded Local H three later.
+
+[DOC 2 | id=doc_gold_1 | title=For Against]
+For Against is a United States post-punk/dream pop band from Lincoln, Nebraska.  Despite numerous lineup shuffles and some periods of dormancy, the band has produced material steadily from its 1984 inception to the present.
+
+[DOC 3 | id=doc_2 | title=Beat Happening/Screaming Trees]
+Beat Happening/S is Olympia, Washington) Washington). 1980s.
+
+[DOC 4 | id=doc_3 | title=Shawnee State Fishing Lake]
+Shawnee State approximately Topeka, Kansas, northern confused the
+
+[DOC 5 | id=doc_4 | title=Real estate benchmarking]
+Real estate benchmarking is standard measurement analyze investment property. general comparison measurement. indicators
+Answer:

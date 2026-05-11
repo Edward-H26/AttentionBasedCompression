@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What did The Legal Tender Act of 1862 establish?
+Contexts:
+1
+ 1879 Meiji annexation Ryukyu Islands. China objected Grant arbitrate. Japan claim stronger.
+ 2
+ Legal Tender Act 1862 United States Note first paper currency. money supply war.
+ 3
+ Sphaerius acaroides Myxophaga
+ 4
+ Ontario newspaper offered $100 reward wolf attack. money uncollected. Theodore Roosevelt wolves north-western Montana Washington equal shyer.
+ 5_4
+ highest point Cerro Catedral 513. meters (1,685 ft 3 in 'Sierra de CarapÃ©' mountain range. southwest RÃ­o de la Plata Uruguay River ParanÃ¡ River.
+Answer:

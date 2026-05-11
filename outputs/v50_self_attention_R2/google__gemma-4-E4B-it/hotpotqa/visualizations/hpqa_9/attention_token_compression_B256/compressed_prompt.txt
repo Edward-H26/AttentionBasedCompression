@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are Local H and For Against both from the United States?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Local H]
+Local H is an American band originally Zion, 1987 Local H three
+
+[DOC 2 | id=doc_gold_1 | title=For Against]
+For Against is a United States post-punk/dream pop band from Lincoln, Nebraska.  Despite numerous lineup shuffles and some periods of dormancy, the band has produced material steadily from its 1984 inception to the present.
+
+[DOC 3 | id=doc_2 | title=Beat Happening/Screaming Trees]
+Beat Happening/Screaming Trees is an EP and a one-off collaboration between Beat Happening (from Olympia, Washington) and Screaming Trees (from Ellensburg, Washington).  Originally released Homestead Records 1988, was later reissued of Happening's "Crashing 2002.  The journal Kurt Cobain contains a draft a Mark Lanegan, described "Polly Pereguin" as his favorite pop song 1980s.
+
+[DOC 4 | id=doc_3 | title=Shawnee State Fishing Lake]
+Shawnee State Fishing Lake is approximately eight miles northwest of Topeka, Kansas, in northern Shawnee County, Kansas.  This lake sometimes confused Lake Shawnee, the east Topeka. is a 135 acre lake 25  This is a manmade freshwater constructed 1960s.  The widest of the be reached a of  The asphalted the the Humphrey
+
+[DOC 5 | id=doc_4 | title=Real estate benchmarking]
+Real estate benchmarking is the the a investment property.  In refers the comparison real against a measurement.  In narrow term benchmarking refers to the real indicators real properties.
+Answer:

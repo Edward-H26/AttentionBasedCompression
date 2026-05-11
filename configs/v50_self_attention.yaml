@@ -1,0 +1,109 @@
+# PRIMARY (V1 spec, "uncompromised"): each generator does its OWN attention
+# scoring. The compression decisions reflect what THAT model attends to —
+# the methodological motivation is that the generator has typically already
+# processed the document at least once during deployment, so its attention
+# pattern is the most faithful proxy for what matters at generation time.
+#
+# All three generators run locally. With ~78 GB free GPU memory each model
+# loads, runs, and unloads in turn — no API calls, no external dependencies,
+# fully reproducible.
+method_name: attention_token_compression
+raw_top_k: 5
+budgets: [128, 256, 384, 512]
+
+models:
+  - meta-llama/Llama-3.1-8B-Instruct
+  - Qwen/Qwen3.5-9B
+  - google/gemma-4-E4B-it
+
+# scoring_model_id intentionally unset → each model in `models:` does both
+# scoring and generation locally (V1 self-attention mode).
+
+datasets:
+  - natural_questions
+  - hotpotqa
+
+scoring:
+  mode: full_prompt
+  attn_implementation: eager
+  dtype: bfloat16
+  device_map: auto
+  use_chat_template: true
+  qwen_disable_thinking: true
+  query_token_policy: literal_question_standalone_tokenize
+  layer_policy: all_usable_layers
+  layer_subset: all
+  layer_aggregation: mean
+  head_aggregation: mean
+  query_aggregation: sum
+  min_usable_layer_fraction: 0.50
+  per_layer_hook_aggregation: true
+  attention_buffer_target: gpu
+  hybrid_architecture_handling: skip_non_standard_layers
+  sink_exclusion:
+    exclude_bos: true
+    exclude_first_n_per_chunk: 4
+    exclude_metadata_adjacent: true
+
+compression:
+  budget_semantics: document_body_tokens_only
+  cross_chunk_normalization: sqrt_length
+  chunk_top_k_fraction: 0.10
+  chunk_top_k_min: 1
+  chunk_top_k_max: 32
+  chunk_min_tokens: 0
+  chunk_max_fraction_of_budget: 0.40
+  word_atomic: true
+  word_unit_score_aggregation: max
+  use_ellipsis: false
+  preserve_metadata_for_retained_chunks: true
+
+baselines:
+  first_n: true
+  # LLMLingua-2 (Pan et al. 2024) — token-level classifier-based compressor.
+  # Loaded once per pipeline run; ~500 MB GPU + ~1-3s/example.
+  llmlingua2: true
+  llmlingua2_model_id: microsoft/llmlingua-2-xlm-roberta-large-meetingbank
+
+generation:
+  backend: local
+  prompt_template: rankify_compat
+  preserve_rankify_typo: true
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 48
+  strip_qwen_think_tags: true
+
+latency:
+  warmup_runs: 0
+  timed_runs: 1
+  reduction: median
+  cuda_synchronize: true
+  single_stream: true
+
+failure_policy:
+  per_example_skip: true
+  abort_threshold_fraction: 0.50
+  attempted_floor_for_threshold: 20
+
+logging:
+  output_dir: outputs/v50_self_attention
+  save_native_schema: true
+  save_sidecar_jsonl: true
+  save_deletion_audit_csv: true
+  save_failures_jsonl: true
+
+visualization:
+  enable: true
+  examples: first_10_plus_failures
+  attention_heatmap_unit: token
+  deletion_overlay_unit: word
+  chunk_allocation_chart: stacked_bar_over_budgets
+
+determinism:
+  do_sample: false
+  cudnn_deterministic: true
+  use_deterministic_algorithms: true
+  cublas_workspace_config: ":4096:8"
+
+evaluate_budgets_order: largest_first

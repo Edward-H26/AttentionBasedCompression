@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What did The Legal Tender Act of 1862 establish?
+Contexts:
+[DOC 1 | id=doc_0 title=Wikipedia]
+ 1879 Meiji government Japan announced annexation Ryukyu Islands. China objected Grant asked arbitrate. decided Japan's claim to islands stronger ruled Japan's favor.
+ [DOC 2  id=doc_gold title=Wikipedia]
+ Legal Tender Act of 1862 established United States Note first paper currency United States history. increase money supply pay fighting war.
+ [DOC 3  id=doc_2  title=Wikipedia]
+ Sphaerius acaroides member small suborder Myxophaga
+ [DOC 4  id=doc_3  title=Wikipedia]
+ Canada Ontario newspaper offered $100 reward for unprovoked wolf attack on human. money left uncollected. Theodore Roosevelt considered large timber wolves of north-western Montana Washington equal size strength to Northern European wolves noted shyer around man. "Hunting the Grisly Other Sketches" Theodore Roosevelt 1893
+ [DOC 5  id=doc_4  title=Wikipedia]
+ highest point country Cerro Catedral at 513. 66 meters (1,685 ft 3 in) 'Sierra de CarapÃ©' mountain range. southwest RÃ­o de la Plata estuary Uruguay River western border ParanÃ¡ River not run through Uruguay.
+Answer:

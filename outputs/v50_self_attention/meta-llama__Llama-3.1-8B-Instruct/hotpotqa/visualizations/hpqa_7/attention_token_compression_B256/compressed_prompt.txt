@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The arena where the Lewiston Maineiacs played their home games can seat how many people?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Androscoggin Bank Colisée]
+The Androsc Colisée (formerly Maine and Lewiston Colisee) is 4,000 capacity (3,677 seated) arena, Lewiston, Maine, opened 1958.  Muhammed Liston.
+
+[DOC 2 | id=doc_gold_1 | title=Lewiston Maineiacs]
+The Lewiston Maineiacs were a junior ice hockey team of the Quebec Major Junior Hockey League based in Lewiston, Maine.  The team played its home games at the Androscoggin Bank Colisée.  They were the second QMJHL team in the United States, and the only one to play a full season.  They won the President's Cup in 2007.
+
+[DOC 3 | id=doc_2 | title=Paul Sauvage (aviator)]
+Sergent Paul Sauvage was World flying ace credited with and unconfirmed aerial victories.  posted to Nieuport for Escadrille 65, his 1916. the youngest ace on 2 October, and that distinction his anti-aircraft 7, 1917.
+
+[DOC 4 | id=doc_3 | title=Joshua Parlby]
+Joshua Parlby (born 1855 in Longton, Staffordshire) was an English football manager who managed Manchester City in the 1890s.
+
+[DOC 5 | id=doc_4 | title=Catharina Felser]
+Catharina 2, 1982) driver Siegburg, North Rhine-Westphalia.  Catharina 1997, up in 2000. in in Ford, 2000.  In 2001, she competed in German Formula BMW.
+Answer:

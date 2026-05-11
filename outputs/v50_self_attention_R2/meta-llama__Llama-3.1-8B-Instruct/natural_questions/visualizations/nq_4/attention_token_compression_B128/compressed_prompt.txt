@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did Lincoln begin his political career?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The Philippines saw the U.S. for first time using systematic doctrine counter-insurgency. Despite Roosevelt able insurgency 1902. course U.S. teachers effort.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+Coulomb leaves a legacy as a hero in the field of geotechnical engineering for his contribution to retaining wall design.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+Theodore Roosevelt, 6 1919), known intimates) twenty-sixth the United United age 42. New naturalist, range "pronounced it the it 'Rose.'"
+
+[DOC 4 | id=doc_gold | title=Wikipedia]
+Engraving of Anti-Masonic 1831. 1832, 1835. 26th the 1833 1843, re-nomination 1842.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+* Wilson was president of the American Political Science Association in 1910.
+Answer:

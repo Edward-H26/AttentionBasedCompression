@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Was Abraham Lincoln the sixteenth President of the United States?
+Contexts:
+[DOC 1 id=doc_0 title=Wikipedia
+ Faraday proposed electromagnetic forces into empty space around conductor. idea rejected scientists Faraday accepted. concept of lines flux charged bodies magnets electric magnetic fields. model crucial to development electromechanical devices dominated engineering industry 19th century.
+ [DOC 2 id=doc_gold title=Wikipedia
+ cause view. acknowledged by scientific men great service to science. say yes no conclusions clear future progress. some hesitate thoughts disturbed. Life and Letters 2:389.
+ [DOC 3 id=doc_2 title=Wikipedia
+ Holmes, James R. Theodore Roosevelt World Order Police Power in International Relations. 2006. 328 pp.
+ [DOC 4 id=doc_3 title=Wikipedia
+ Kazakhstan largest wolf population 90,000 versus Canada three and a half times larger. Since Soviet Union wolf hunting decreased profit. 2,000 killed yearly for $40 bounty numbers risen. poachers reduced Kazakhstani main prey species saiga antelope from 1. 5 million to 150,000 selling horns to Chinese traditional medicine. accounted for large number wolves Kazakhstan. after decline wolves encroach attack livestock.spring Amangeldy Hills reproduce feed small mammals.
+ [DOC 5 id=doc_4 title=Wikipedia
+ Eudyptes
+Answer:

@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did the Gettysburg address argue that America was born?
+Contexts:
+[DOC 1 | id=doc_0  title=Wikipedia]
+ found in Declaration justification for Whig economic policy opposition to territorial expansion nativist platform of Know Nothings. claiming all men created free Lincoln and Whigs argued freedom required economic advancement expanded education territory grow ability nation to absorb growing immigrant population. Guelzo pg. 194-195
+ [DOC 2 | id=doc_1 | title=Wikipedia]
+ In 1906 universal suffrage adopted in Grand Duchy of Finland second country in world where happened. relationship Grand Duchy Russian Empire soured when Russian government restrict Finnish autonomy. universal suffrage nearly meaningless emperor not approve laws adopted Finnish parliament. Desire for independence gained ground among radical nationalists socialists.
+ [DOC 3 | id=doc_gold | title=Wikipedia]
+ Adams sponsor of American Revolution in Massachusetts driving force for independence in 1776 Jefferson called him "Colossus of Independence". represented Continental Congress in Europe. major negotiator of eventual peace treaty with Great Britain responsible for obtaining loans from Amsterdam money market necessary for conduct Revolution. prestige secured two elections as Washington's Vice President election to succeed him. As President frustrated by battles inside Federalist party against faction led Alexander Hamilton broke with them to avert major conflict with France in 1798 during Quasi-War crisis. became founder of important family of politicians, diplomats historians reputation improved.
+ [DOC 4 | id=doc_3 | title=Wikipedia]
+ * Gore Vidal. Lincoln ISBN 0-375-70876-6, novel.
+ [DOC 5 | id=doc_4 | title=Wikipedia]
+electric car company Tesla Motors named company tribute to Nikola Tesla. website states: namesake Tesla Roadster is genius Nikola Tesla [. ] confident if he alive today Nikola Tesla would look over our car nod head with understanding approval. Why Name "Tesla"? Tesla Motors, Inc. , 2006
+Answer:

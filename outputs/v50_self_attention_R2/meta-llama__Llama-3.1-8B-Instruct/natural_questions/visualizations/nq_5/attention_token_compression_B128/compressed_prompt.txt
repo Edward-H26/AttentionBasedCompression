@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What did The Legal Tender Act of 1862 establish?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+In 1879, Meiji government Japan announced annexation Islands. China objected, Grant was to arbitrate the matter. He stronger ruled favor.
+
+[DOC 2 | id=doc_gold | title=Wikipedia]
+The Legal Tender Act of 1862 established the United States Note, the first paper currency in United States history.  This was done to increase the money supply to pay for fighting the war.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+Sphaerius acaroides, a member of the small suborder Myxophaga
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+In Canada, an an unprovoked a uncollected. in and "Hunting Sketches" 1893
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+The highest point in the Catedral 3 'Sierra CarapÃ©' RÃ­o Plata, the ParanÃ¡ River, does not itself.
+Answer:

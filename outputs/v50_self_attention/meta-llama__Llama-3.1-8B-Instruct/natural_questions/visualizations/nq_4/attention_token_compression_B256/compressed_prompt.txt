@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did Lincoln begin his political career?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The Philippines saw the U.S. Army for the first time using a systematic doctrine of counter-insurgency. Despite the ad hoc nature the force deployed Roosevelt the Army was able to end the insurgency by 1902. Over the course of the war the U.S. Engineers built 3000 miles roads and education system, thousands American teachers to spearhead the effort.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+Coulomb leaves a legacy as a hero in the field of geotechnical engineering for his contribution to retaining wall design.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+Theodore Roosevelt, Jr. ( ; October 27 1858   6 1919), known the intimates) twenty-sixth President the United States, leader the Movement. the President United the age 42. served Governor New York, naturalist, author, Roosevelt range "cowboy" name, mispronounced, "pronounced as it the syllable it 'Rose.'"
+
+[DOC 4 | id=doc_gold | title=Wikipedia]
+Engraving of Millard FillmoreIn 1828, Fillmore was elected the New Assembly on Anti-Masonic ticket, one term, 1829 1831. Thurlow the Congress 1832, 1835. 1836 Congress, 26th and the 27th and in 1833 to 1843, a for re-nomination in 1842.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+* Wilson was president of the American Political Science Association in 1910.
+Answer:

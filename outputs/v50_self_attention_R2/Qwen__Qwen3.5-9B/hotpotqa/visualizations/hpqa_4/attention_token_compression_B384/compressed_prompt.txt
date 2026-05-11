@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Adriana Trigiani]
+Adriana Trigiani is an Italian American best-selling author of sixteen books, television writer, film director, and entrepreneur based in Greenwich Village, New York City.  Trigiani has published a novel a year since 2000.
+
+[DOC 2 | id=doc_gold_1 | title=Big Stone Gap (film)]
+Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.  Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.  The film had its world premiere at the Virginia Film Festival on November 6, 2014.
+
+[DOC 3 | id=doc_2 | title=Battle of Adwa]
+The Battle of Ad (Amharic: Adowa, sometimes Italian name "Adua") was fought on March 1896/Yekatit 1889 according Ethiopian calendar between Ethiopian Empire and Kingdom Italy near the town of Adwa, Ethiopia, Tigray.  This climactic battle First Italo-Ethiopian War, decisive defeat Italy secured sovereignty.
+
+[DOC 4 | id=doc_3 | title=D1NZ]
+D1NZ is a production car drifting series in New Zealand. currently no New Zealand drifting championship D1NZ premier series running clubsport under MotorSport began early drifting Since involving series includes championships: Pro and Pro-sport. New competitors prove entering championship (unless Organizers New a Despite moniker, series not related the Japanese D1 Grand Prix recognised longest drifting the world.
+
+[DOC 5 | id=doc_4 | title=Muthuchippi Poloru]
+"Muthuchippy Poloru" is a Malayalam song composed by Shaan Rahman that featured in the film "Thattathin Marayathu".  Written Anu Jose. was sung by Sachin and actress Remya song one the most popular Malayalam songs 2012 and won later reused the Telugu remake of "Thattathin Marayathu", "Saheba Subramanyam", "Muddu Muddu".
+Answer:

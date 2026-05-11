@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: 2014 S/S is the debut album of a South Korean boy group that was formed by who?
+Contexts:
+[DOC 1  id=doc_gold_0 title=2014 S/S]
+ 2014 S/S debut album South Korean group WINNER. released August 12, 2014 Entertainment. members credited writing lyrics composing majority album songs.
+ [DOC 2  id=doc_gold_1 title=Winner (band)]
+ Winner (Hangul WINNER South Korean boy group formed 2013 Entertainment debuted 2014. four members Jinwoo Seunghoon Mino Seungyoon. Originally five-piece group Taehyun departed November 2016.
+ [DOC 3  id=doc_2 title=Robert R. Hood]
+. Hood American government official Assistant Secretary of Defense for Legislative Affairs. previously vice president government affairs CH2M. Past roles White House Special Assistant to President Office Legislative Affairs Department of Defense principal deputy assistant secretary legislative affairs deputy under secretary defense budget appropriations affairs. director congressional affairs National Nuclear Security Administration.
+ [DOC 4  id=doc_3 title=Victoria Hanley]
+ Hanley American young adult fantasy novelist. first three books "The Seer And The Sword", "The Healer's Keep" "The Light Of The Oracle". newest book March 2012) sequel series "Indigo Magic", Egmont USA. published two non-fiction books Cotton Wood Press "Seize the Story Handbook For Teens Write", "Wild Ink Grownups Guide To Writing Fiction For Teens".
+[DOC 5 id=doc_4 title=City of Angels (film)]
+ City of Angels 1998 American romantic fantasy film directed Brad Silberling starring Nicolas Cage Meg Ryan. Set Los Angeles, California loose remake Wim Wenders' 1987 film "Wings of Desire" Himmel über set Berlin. "City of Angels" tells story angel (Cage falls in love with mortal woman (Ryan), wishes become human. guidance man (Dennis Franz transition immortality angel discovers human experience.
+Answer:

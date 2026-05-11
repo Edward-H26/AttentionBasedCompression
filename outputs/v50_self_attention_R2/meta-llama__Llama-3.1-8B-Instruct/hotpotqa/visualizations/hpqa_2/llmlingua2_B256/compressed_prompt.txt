@@ -1,0 +1,12 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+1 Hork-Bajir Chronicles
+ second "Animorphs. Applegate. before Ellimist Chronicles Andalite Chronicles. introduced Tobias Hork-Bajir Hamee Yeerks enslaved Hork-Bajir Aldrea Dak Hamee Hork-Bajir invasion. Aldrea Dak Hamee Esplin 9466.
+ 2_gold_1=Animorphs
+ science fantasy series Applegate Michael Grant. published Scholastic. first person six characters. Horror war dehumanization sanity morality innocence leadership freedom growing up themes.
+ 3-Marchetti SM. 79
+. three-engined Italian medium bomber wood-metal structure. set 26 world records fastest medium bomber. Spanish Civil War flew World War II.success torpedo bomber Mediterranean best-known Italian aeroplane. recognizable distinctive fuselage liked crews gobbo maledetto.
+ March 7 1966 Fujioka Gunma musician singer-songwriter. vocalist Buck-Tick 1985 drummer 1983. solo album 2004 member Schwein Imai Sascha Konietzko Raymond Watts. solo project Mortal.
+ Skies
+ manga Akira Sugano Etsumi Ninomiya. licensed Digital Manga Publishing first volume 28 August 2008. four brothers sister adopted son.
+Answer:

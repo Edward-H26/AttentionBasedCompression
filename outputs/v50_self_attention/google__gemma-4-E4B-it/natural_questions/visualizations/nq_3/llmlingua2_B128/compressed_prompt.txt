@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: How many long was Lincoln's formal education?
+Contexts:
+[DOC 1 id_0 title
+ penguins feed krill fish squid sealife. half life land half oceans.
+ 2
+ Seventeen days later woman Sara Jane Moore tried kill Ford San Francisco thwarted former Marine Oliver Sipple. One injured sentenced life prison.
+ 3_2
+ 30 subspecies Leopard.
+ 4_3
+ respected scientist Faraday spent construction light houses protecting ships corrosion.
+ 5_gold
+ Lincoln education 18 months. self-educated read book. Life of George Washington mastered Bible Shakespeare English history plain writing style. talented wrestler ax 1860 Republican National Convention. avoided hunting fishing killing. tall reading manual labor.
+Answer:

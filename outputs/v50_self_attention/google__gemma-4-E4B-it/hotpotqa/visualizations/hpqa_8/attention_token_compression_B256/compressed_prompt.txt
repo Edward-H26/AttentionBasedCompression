@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who is older, Annie Morton or Terry Richardson?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Annie Morton]
+Annie Morton (born October 1970) Annie Richardson,  She co-founded products.
+
+[DOC 2 | id=doc_gold_1 | title=Terry Richardson]
+Terrence "Uncle Terry" Richardson (born August 14, 1965) an American fashion photographer  He "Vogue", "Vanity "Harper's "i-D",
+
+[DOC 3 | id=doc_2 | title=2009–10 VCU Rams men's basketball team]
+The 2009–10 basketball represented Virginia 2009–10 season.  This coach Shaka Smart's first season VCU. compete C. finished the 27–9, semifinals the 2010 Men's Tournament.  They were champions 2010 Invitational.
+
+[DOC 4 | id=doc_3 | title=Gervais Raoul Lufbery]
+Gervais Raoul Victor Lufbery (March 14, 1885 – May 19, 1918) was a French and American fighter pilot and flying ace in World War I. Because he served in both the French Air Force, and later the United States Army Air Service in World War I, he is sometimes listed alternately as a French ace or as an American ace.  Officially, all but one of his 17 combat victories came while flying in French units.
+
+[DOC 5 | id=doc_4 | title=Gerald R. Ford Freeway]
+The Gerald R. Ford Freeway refers to Interstate Highways named for former President Gerald R. Ford in Omaha (where he was born) and Michigan (where he grew up and was a Congressman):
+Answer:

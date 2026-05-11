@@ -1,8 +1,17 @@
 # Internal working spec and implementation plan (private)
 plan/
 
-# Run outputs (large, regenerable)
-outputs/
+# Run outputs are large and regenerable, ignore by default ...
+outputs/*
+# ... but ship the two canonical self-attention experiments
+# (R1 baseline = layer_subset:all  and  R2 refinement = layer_subset:late_half)
+# so collaborators can inspect the headline numbers + figures.
+!outputs/v50_self_attention/
+!outputs/v50_self_attention_R2/
+# Within those canonical runs, skip the per-token attention sidecar
+# (~250 MB per run; regenerable, only needed for re-analysis).
+outputs/v50_self_attention/**/attention_compression.jsonl
+outputs/v50_self_attention_R2/**/attention_compression.jsonl
 
 # Hugging Face cache
 .cache/
@@ -26,6 +35,7 @@ dist/
 .vscode/
 .idea/
 .DS_Store
+.claude
 
 # Virtual environments
 venv/
@@ -36,3 +46,6 @@ env/
 *.log
 .env
 .env.local
+
+# Tests (kept local; not part of the published package)
+tests/

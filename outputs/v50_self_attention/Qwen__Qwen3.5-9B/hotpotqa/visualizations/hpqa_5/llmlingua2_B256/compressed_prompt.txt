@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: 2014 S/S is the debut album of a South Korean boy group that was formed by who?
+Contexts:
+1 id_gold_0 title S/S
+ 2014 debut album South WINNER. released August 12 2014 Entertainment. members lyrics composing songs.
+ 2 id_gold_1 title=Winner (band
+ Winner South Korean boy group formed 2013 Entertainment debuted 2014. four members Jinwoo Seunghoon Mino Seungyoon. five-piece group Taehyun departed November 2016.
+ 3 id_2 title R. Hood
+. American government official Assistant Secretary Defense Legislative Affairs. vice president affairs CH2M. Past roles White House Special Assistant President Department Defense deputy assistant secretary secretary. director congressional affairs National Nuclear Security Administration.
+ 4 id_3 title=Victoria Hanley
+ American young adult fantasy novelist. books Seer Healer's Keep Light Oracle. newest March 2012) sequel "Indigo Egmont USA. two non-fiction books Cotton Wood Press "Seize Story Handbook Teens Ink Guide Writing Fiction Teens.
+5 id_4 title of Angels
+ 1998 American romantic fantasy film Brad Silberling starring Nicolas Cage Meg Ryan. Set Los Angeles California remake Wim Wenders' 1987 "Wings of Desire" Berlin. angel (Cage love mortal woman wishes become human. guidance man (Dennis Franz immortality discovers human experience.
+Answer:

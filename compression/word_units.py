@@ -79,5 +79,3 @@ def group_word_units(
     return units
 
 
-def units_for_chunk(units: Iterable[WordUnit], chunk_id: str) -> list[WordUnit]:
-    return [u for u in units if u.chunk_id == chunk_id]

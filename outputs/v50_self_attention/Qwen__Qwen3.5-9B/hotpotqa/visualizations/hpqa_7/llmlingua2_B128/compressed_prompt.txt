@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The arena where the Lewiston Maineiacs played their home games can seat how many people?
+Contexts:
+1 Bank Colisée
+ Maine Civic Center Lewiston Colisee (3,677 arena 1958. World Heavyweight Title fight Muhammed Ali Sonny Liston.
+ 2 Maineiacs
+ Lewiston Maine. Androscoggin Bank Colisée. second QMJHL team full season. President's Cup 2007.
+ 3 Sauvage
+ World War I ace eight six victories. Escadrille 1916. youngest French ace 1917.
+ 4 Parlby
+ football manager Manchester City.
+ 5 Felser
+ race car driver Siegburg. karting 1997 Austrian Formula Ford. BMW.
+Answer:

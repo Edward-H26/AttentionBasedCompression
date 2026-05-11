@@ -1,0 +1,14 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did Lincoln begin his political career?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The Philippines saw the U.S. Army for the first time using a systematic doctrine of counter-insurgency. Despite the ad hoc nature of the force deployed by Roosevelt the Army was able to end the insurgency by 1902. Over the course of the war the U.S. Army Corps of Engineers built over 3000 miles of roads and worked to build an entire education system, even bringing in thousands of American teachers to spearhead the effort.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+Coulomb leaves a legacy as a hero in the field of geotechnical engineering for his contribution to retaining wall design.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+Theodore Roosevelt, Jr. ( ; October 27 1858   January 6 1919), also known as T.R., and to the public (but never to friends and intimates) as Teddy, was the twenty-sixth President of the United States, and a leader of the Republican Party and of the Progressive Movement.   He became the youngest President in United States history at the age of 42. He served in many roles including Governor of New York, historian, naturalist, explorer, author, and soldier. Roosevelt is most famous for his personality: his energy, his vast range of interests and achievements, his model of masculinity, and his "cowboy" persona. His last
+
+[DOC 4 | id=doc_gold | title=Wikipedia]
+Engraving of Millard
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did the Gettysburg address argue that America was born?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+He found in the Lincoln nation the pg.194-195
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+In 19 universal suffrage was adopted the Grand Finland, country the world where this happened. the relationship Grand Russian soured made restrict Finnish autonomy. the universal suffrage practise meaningless, emperor did approve laws adopted parliament. Desire for independence gained ground,
+
+[DOC 3 | id=doc_gold | title=Wikipedia]
+Adams, a sponsor the American Revolution Massachusetts, independence 1776; Jefferson a the of Revolution. Washington's President   As President, 1798, Quasi-War the founder has
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* Gore Vidal. Lincoln ISBN 0-375-70876-6, a novel.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+An electric car company Tesla Roadster Weâre 2006
+Answer:

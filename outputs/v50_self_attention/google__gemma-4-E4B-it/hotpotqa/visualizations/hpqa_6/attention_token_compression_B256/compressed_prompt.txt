@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Eenasul Fateh]
+Eenasul Fateh (Bengali: ঈনাসুল ফাতেহ ; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant.
+
+[DOC 2 | id=doc_gold_1 | title=Management consulting]
+Management consulting is the practice helping organizations to improve their performance, primarily through the organizational and improvement.  Organizations consultants for reasons, consultants'
+
+[DOC 3 | id=doc_2 | title=Snoecks]
+Snoecks is Belgian Corbijn, Mueck,
+
+[DOC 4 | id=doc_3 | title=P'ent'ay]
+P'ent' (from , also transliterated Pente) is an language term Christian of Protestant denomination, widely Ethiopia Eritreans abroad.  The term coined 1960s pejorative churches experience.  Today, are of churches.  The term a shortening the "Pentecostal"; however, referring not.  Some the population Ethiopia. equivalent rendition Evangelicals. Evangelical denominations Ethiopia the Yesus Gospel) foundation") Mennonite.  Some P'ent'ay communities Yesus been influenced Orthodox Church, ...
+
+[DOC 5 | id=doc_4 | title=Mikhail Gorbachev]
+Mikhail Sergey Gorbachev, ( ; born 2 1931) is a former statesman.  He the leader of the 1985 1991. the country's Chairman the 1989, 1989 1990, Union]] from 1990 1991).
+Answer:

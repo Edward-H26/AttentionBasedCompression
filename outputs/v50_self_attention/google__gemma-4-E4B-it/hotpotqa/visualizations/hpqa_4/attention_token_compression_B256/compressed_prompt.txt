@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Adriana Trigiani]
+Adriana Trigiani is an Italian American best-selling author of sixteen books, television writer, director, and entrepreneur based in Greenwich Village, New York City.  Trigiani has a novel 2000.
+
+[DOC 2 | id=doc_gold_1 | title=Big Stone Gap (film)]
+Big Stone Gap is romantic comedy film directed Adriana Trigiani and  Based Trigiani's Virginia Gap the
+
+[DOC 3 | id=doc_2 | title=Battle of Adwa]
+The Battle of Ad አድዋ; Italian "Adua") was fought 2 1896/Yekatit 1889 Ethiopian calendar between Ethiopian the of Italy near town Ethiopia, Tigray.  This a Italy sovereignty.
+
+[DOC 4 | id=doc_3 | title=D1NZ]
+D1NZ is a production car drifting series New Zealand.  There is currently no New Zealand drifting championship so premier series clubsport event Zealand.  It began in 2003 drifting country to organise circuit. has to professional, drivers cars.  The series championships: Pro-sport.  New competitors generally to the Pro-sport championship championship (unless an series).  Organizers New Zealand, environment.  Despite moniker, series related the Japanese D1 Grand Prix series.  It been recognised longest drifting the world.
+
+[DOC 5 | id=doc_4 | title=Muthuchippi Poloru]
+"Muthuch is a Malayalam song film "Thattathin Marayathu". Jose. actress Nambeesan.  The was Malayalam 2012 reused Telugu remake Marayathu", "Saheba Subramanyam", Muddu".
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: How many long was Lincoln's formal education?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+Most penguins feed on krill, fish, forms underwater. half life and half the oceans.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+Seventeen days later, another woman, Sara Moore, tried to kill Ford he San Francisco, thwarted Sipple deflected shot. fired, life in prison.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+It has been suggested that there may be as many as 30 extant subspecies of the Leopard.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+As a respected scientist in a nation with maritime interests, Faraday spent extensive amounts of time on projects such as the and operation of light houses and the bottoms of ships from corrosion.
+
+[DOC 5 | id=doc_gold | title=Wikipedia]
+Lincoln's formal education consisted of about 18 months of schooling. Largely he the Shakespeare, used grandiose the did at  , inches strong, much be labor.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Adriana Trigiani]
+Adriana Trigiani is an Italian American best-selling author of sixteen books, television writer, film director, and entrepreneur based in Greenwich Village, New York City.  Trigiani has published a novel a year since 2000.
+
+[DOC 2 | id=doc_gold_1 | title=Big Stone Gap (film)]
+Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society.  Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s.  The film had its world premiere at the Virginia Film Festival on November 6, 2014.
+
+[DOC 3 | id=doc_2 | title=Battle of Adwa]
+The Battle of Adwa (Amharic: አድዋ; Amharic translated: Adowa, or sometimes by the Italian name "Adua") was fought on 2 March 1896/Yekatit 23, 1889 according to Ethiopian calendar between the Ethiopian Empire and the Kingdom of Italy near the town of Adwa, Ethiopia, in Tigray.  This climactic battle of the First Italo-Ethiopian War, was a decisive defeat for Italy and secured Ethiopian sovereignty.
+
+[DOC 4 | id=doc_3 | title=D1NZ]
+D1NZ is a production car drifting series in New Zealand.  There is currently no New Zealand drifting championship so D1NZ is the premier series running clubsport event under MotorSport New Zealand.  It began early 2003 competition consisting drifting teams over the country organise regulate Drifting events circuit.  Since it to grow larger professional, now involving professional drivers sponsored cars. The series includes two championships: Pro and Pro-sport. New competitors generally need prove championship entering Pro championship (unless coming from equivalent international series). Organizers aim in New Zealand, a regulated environment.  Despite moniker, the series is not related to the Japanese D1 Grand Prix series. It recognised longest running drifting series in the world.
+
+[DOC 5 | id=doc_4 | title=Muthuchippi Poloru]
+"Muthuchippy Poloru" is a Malayalam song composed by Shaan Rahman that featured in the film "Thattathin Marayathu".  Written by Anu Elizabeth Jose.  It was sung by Sachin Warrier and actress Remya Nambeesan.  The song was one of the most popular Malayalam songs of 2012 and won several awards.  It was later reused in the Telugu remake of "Thattathin Marayathu", "Saheba Subramanyam", as "Muddu Muddu".
+Answer:

@@ -1,0 +1,13 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?
+Contexts:
+1_0 title=Laleli Mosque
+ 18th-century Ottoman mosque Laleli Fatih Istanbul Turkey.
+ 2 title Sultan Mansion
+ historical Bosphorus Ortaköy Istanbul named Esma cultural center.
+ 3_2 title St. Andre
+. December 8 1939 Ishpeming Michigan American former ski jumper 1960 Winter Olympics.
+ 4_3 title (musician
+ Desser 1971 Canadian singer-songwriter Thornhill Ontario.
+ 5_4 title Airport
+ IATA PMF LIMP. 3 northwest Parma Emilia-Romagna. opened 5 May 1991. Giuseppe Verdi Airport.
+Answer:

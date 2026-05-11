@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Was Abraham Lincoln the first President of the United States?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+Lincoln provided Grant with new replacements and mobilized his party to support Grant and win local support for the war effort. Sherman's capture of Atlanta in September ended defeatist jitters; the Democratic Party was deeply split, with some leaders and most soldiers openly for Lincoln; the Union party was united and energized, and Lincoln was easily reelected in a landslide. He won all but two states, capturing 212 of 233 electoral votes.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+;Demography and statistics
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+*During the dry season elephants use their tusks to dig into dry river beds to reach underground sources of water. These newly dug water holes may become the only source of water in the area.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+*  Turtles of the World: Extensive information on all known turtles, tortoises and terrapins, including key and quiz.
+
+[DOC 5 | id=doc_gold | title=Wikipedia]
+Presidential debates were reintroduced for the first time since the 1960 election. While Ford was seen as the winner of the first debate, during the second debate he inexplicably blundered stated, "There no Soviet domination of Eastern Europe and never will a Ford Administration." Ford also said did "believe the Poles consider themselves dominated the Soviet Union."  Election 2000: 1976 Presidential Debates. CNN (2001).  Retrieved December 31, 2006.   In an interview years later, Ford said he had intended to imply that the Soviets would never crush the spirits of eastern Europeans seeking independence.  However, the phrasing was so awkward that questioner Max Frankel was visibly incredulous at the response.
+Answer:

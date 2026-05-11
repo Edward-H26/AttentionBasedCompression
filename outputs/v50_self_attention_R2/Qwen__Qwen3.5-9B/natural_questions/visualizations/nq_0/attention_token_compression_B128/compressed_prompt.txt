@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Was Abraham Lincoln the sixteenth President of the United States?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+Near the end of his career Faraday proposed electromagnetic extended empty conductor. This rejected his fellow live accepted. lines emanating provided fields. mental successful electromechanical dominated the
+
+[DOC 2 | id=doc_gold | title=Wikipedia]
+* "If you would cause your view ... to acknowledged by scientific men; you service science. If even get say yes or no conclusions it clear I some hesitate disturbed." From Life and Letters, 2:389.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+*  Holmes, James R.  Theodore Roosevelt and World Order: Police Power in International Relations. 2006. 328 pp.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+Kazakhstan is currently thought the largest wolf population of any nation the world, versus Canada, saiga 150,000,
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+Eudyptes schlegeli
+Answer:

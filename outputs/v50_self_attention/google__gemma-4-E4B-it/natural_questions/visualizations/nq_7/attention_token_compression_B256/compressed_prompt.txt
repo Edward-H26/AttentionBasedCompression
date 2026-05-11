@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did the Gettysburg address argue that America was born?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+He found in the Declaration justification created free, Lincoln and Whigs argued that this freedom required economic advancement, territory grow, and the nation absorb the immigrant population. Guelzo pg.194-195
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+In 1906, universal suffrage was adopted in the Grand Duchy Finland, the second country the world where this happened. However, the relationship Grand and Russian Empire soured when the Russian government made moves restrict Finnish autonomy. For example, the universal suffrage was in practise nearly meaningless, since emperor did not approve of the laws adopted Finnish parliament. Desire for independence gained ground, among radical nationalists socialists.
+
+[DOC 3 | id=doc_gold | title=Wikipedia]
+Adams, a sponsor the American Revolution Massachusetts, was a independence 1776; Jefferson called him "Colossus Independence". He Continental Congress Europe. was a negotiator eventual chiefly the of Revolution. prestige Washington's President him.   As President, he frustrated Federalist Hamilton, 1798, Quasi-War crisis. He the founder politicians, in has improved.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* Gore Vidal. Lincoln ISBN 0-375-70876-6, a novel.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+An electric car company Tesla named tribute Nikola Tesla. website namesake of Tesla Roadster genius Nikola [...] Weâre alive today, Nikola car nod understanding approval.  Why the Name "Tesla"?, Tesla Motors, Inc., 2006
+Answer:

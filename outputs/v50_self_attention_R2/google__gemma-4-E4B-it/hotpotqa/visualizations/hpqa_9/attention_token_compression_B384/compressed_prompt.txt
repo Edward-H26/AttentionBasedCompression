@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Are Local H and For Against both from the United States?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Local H]
+Local H is an American rock band originally formed Scott Lucas, Garcia, Zion, Illinois 1987.  The members all met 1987 founded Local H three later.
+
+[DOC 2 | id=doc_gold_1 | title=For Against]
+For Against is a United States post-punk/dream pop band from Lincoln, Nebraska.  Despite numerous lineup shuffles and some periods of dormancy, the band has produced material steadily from its 1984 inception to the present.
+
+[DOC 3 | id=doc_2 | title=Beat Happening/Screaming Trees]
+Beat Happening/Screaming Trees is an EP and a one-off collaboration between Beat Happening (from Olympia, Washington) and Screaming Trees (from Ellensburg, Washington).  Originally released on Homestead Records in 1988, it was later reissued as part of Beat Happening's box set "Crashing Through" in 2002.  The journal of Kurt Cobain contains a draft of a letter sent to Mark Lanegan, in which he described "Polly Pereguin" as his favorite pop song of the 1980s.
+
+[DOC 4 | id=doc_3 | title=Shawnee State Fishing Lake]
+Shawnee State Fishing Lake is approximately eight miles northwest of Topeka, Kansas, and is in northern Shawnee County, Kansas.  This lake is sometimes confused with Lake Shawnee, on the east side of Topeka.  It is a 135 acre surface area lake with a maximum depth 25 ft .  This is a manmade freshwater lake, which was constructed in the late 1960s.  The lake is widest dam, south of the lake.  It can be reached by a number of roads.  The only asphalted road reaching it is the southeast corner.  To the north Street the west Humphrey Road.
+
+[DOC 5 | id=doc_4 | title=Real estate benchmarking]
+Real estate benchmarking is the standard of measurement used analyze the financial a real estate investment property.  In general sense, real estate benchmarking refers to the comparison potential real investment properties against a predetermined framework measurement.  In a narrow sense, the term real estate benchmarking refers to the specific real estate indicators used measure the real properties.
+Answer:

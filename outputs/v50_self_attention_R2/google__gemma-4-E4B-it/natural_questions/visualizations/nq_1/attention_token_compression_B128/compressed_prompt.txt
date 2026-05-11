@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Did Lincoln sign the National Banking Act of 1863?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The well-known Nicaraguan Roosevelt
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+The following day about three-quarters 131â170 Massachusetts Boston 120 mayor Sobel, 141 the police 142 the strikers be jobs, Coolidge police force be 182â183
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+The national language of Singapore Malay reasons, is anthem, Singapura". country's independence.  The of a the language are the of the Singlish creole-like to of
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* O'Toole, Patricia.  When Trumpets Call: Theodore Roosevelt after the White House. (2005). pp.
+
+[DOC 5 | id=doc_gold | title=Wikipedia]
+* "If you scientific From Life and Letters, 2:389.
+Answer:

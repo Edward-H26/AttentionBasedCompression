@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Adriana Trigiani]
+Adriana Trigiani is an Italian American best-selling author of sixteen books, television writer, film director, and entrepreneur based in Greenwich Village, New York City.  Trigiani has published a novel a year since 2000.
+
+[DOC 2 | id=doc_gold_1 | title=Big Stone Gap (film)]
+Big Stone Gap is American drama romantic comedy film written directed Adriana Trigiani and for  Based Trigiani's Virginia Big Stone Gap 1970s. the
+
+[DOC 3 | id=doc_2 | title=Battle of Adwa]
+The Battle of Ad (Amharic: አድዋ; Italian name "Adua") was fought 2 March 1896/Yekatit 23, 1889 according to Ethiopian calendar between Ethiopian Empire and the Kingdom of Italy near town Adwa, Ethiopia, Tigray.  This battle Italo-Ethiopian War, was a defeat Italy sovereignty.
+
+[DOC 4 | id=doc_3 | title=D1NZ]
+D1NZ is a production car drifting series in New Zealand.  There is currently no New Zealand drifting championship so D1NZ is the premier series running clubsport advanced event under MotorSport New Zealand.  It began early in 2003 small competition consisting drifting teams country to organise Drifting events circuit.  Since then has continued to grow professional, now involving professional drivers sponsored cars.  The series now includes championships: Pro-sport.  New competitors generally need to prove themselves the Pro-sport championship championship (unless an equivalent international series).  Organizers aim promote educate Drifting New Zealand, a safe environment.  Despite similar moniker, the series not related to the Japanese D1 Grand Prix series.  It has been recognised the longest running drifting series the world.
+
+[DOC 5 | id=doc_4 | title=Muthuchippi Poloru]
+"Muthuch Poloru" is a Malayalam song composed Shaan Rahman that featured film "Thattathin Marayathu".  Written Anu Jose. sung Sachin actress Nambeesan.  The song was popular Malayalam songs 2012 awards.  It later reused Telugu remake "Thattathin Marayathu", "Saheba Subramanyam", as "Muddu Muddu".
+Answer:

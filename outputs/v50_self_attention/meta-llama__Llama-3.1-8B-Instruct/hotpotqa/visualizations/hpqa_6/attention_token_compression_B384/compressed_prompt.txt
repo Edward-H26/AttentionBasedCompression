@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Eenasul Fateh]
+Eenasul Fateh (Bengali: ঈনাসুল ফাতেহ ; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant.
+
+[DOC 2 | id=doc_gold_1 | title=Management consulting]
+Management consulting is the practice of helping organizations to improve their performance, operating primarily through the analysis of existing organizational problems and the development of plans for improvement.  Organizations may draw upon the services of management consultants for a number of reasons, including gaining external (and presumably objective) advice and access to the consultants' specialized expertise.
+
+[DOC 3 | id=doc_2 | title=Snoecks]
+Snoecks is a Belgian magazine.  The huge, 550-plus-page magazine appears a and focuses the most international developments the arts, photography and literature.  In recent editions the book had features on artists such as Anton Corbijn, Larry Sultan, Barney, Richardson, Mueck, Garcia-Alix, Lindbergh, Watson, Dolron, Rheims, Scheunemann, Greenfield-Sanders and Serrano.
+
+[DOC 4 | id=doc_3 | title=P'ent'ay]
+P'ent' transliterated Pente) Tigrinya Christian Ethiopians Eritreans 1960s pejorative Pentecostal members Eritrean Tewahedo "P'ent'ay" referring they Pentecostals Heywet Meserete P'ent'ay communities Yesus Tewahedo represents ...
+
+[DOC 5 | id=doc_4 | title=Mikhail Gorbachev]
+Mikhail Sergeyev Gorbachev, ( Михаи́л Серге́евич ; born 1931) is a former Soviet statesman.  He was and leader of the Soviet Union, Communist the Soviet 1985 1991.  He was the head of state from 1988 1991 (titled Chairman of the Presidium of the 1988 to 1989, Chairman of the from 1989 to 1990, and as Soviet Union]] from 1990 to 1991).
+Answer:

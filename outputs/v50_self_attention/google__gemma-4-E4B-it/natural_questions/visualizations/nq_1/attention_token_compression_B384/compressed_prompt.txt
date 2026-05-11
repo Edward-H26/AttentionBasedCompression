@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: Did Lincoln sign the National Banking Act of 1863?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The well-known Nicaraguan poet RubÃ©n DarÃ­o published in 1905 a poem entitled A Roosevelt (To Roosevelt)      which Cantos Vida y Esperanza (Songs Hope)
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+The following day about three-quarters policemen Boston strike. The Russell,  Coolidge observed conflict, intervened. 131â170  Peters, concerned sympathy strikes, had called up units the Massachusetts National Guard stationed the Boston area and relieved Curtis of duty. Russell, 120  Coolidge, furious the mayor had called out state guard units, finally acted. Sobel, 141  He called up units the National Guard, restored Curtis office, and took control of the police force. Sobel, 142  Curtis proclaimed that none of the strikers would be allowed back their former jobs, and Coolidge issued calls for a new police force be recruited. Russell, 182â183
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+The national language of Singapore is Malay historical reasons, is national anthem, "Majulah Singapura". The official languages Mandarin, Malay Tamil. country's language administration independence. The British English, American influences.  The of Singapore implemented a language medium education the language Singaporean literature.  Public signs are languages. However, the of the population speak localised English Singlish ("Singapore English"), creole-like English, Chinese dialects, Malay languages. The government to of Singlish "Speak English" campaigns.
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* O'Toole, Patricia.  When Trumpets Call: Theodore Roosevelt after the White House. (2005). 494 pp.
+
+[DOC 5 | id=doc_gold | title=Wikipedia]
+* "If you would cause your view ... to be acknowledged by scientific men; you would do a great service to science. If you would even get them to say yes or no to your conclusions it would help to clear the future progress. I believe some hesitate because they do not like their thoughts disturbed." From Life and Letters, 2:389.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did Lincoln begin his political career?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+The Philippines saw the U.S. time using systematic counter-insurgency. Roosevelt insurgency miles roads build entire education system, bringing thousands American teachers spearhead effort.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+Coulomb leaves a legacy as a hero in the field of geotechnical engineering for his contribution to retaining wall design.
+
+[DOC 3 | id=doc_2 | title=Wikipedia]
+Theodore Roosevelt, Jr. ( ; October 27 1858   January 1919), also known T.R., public friends Teddy, was twenty-sixth President States, leader the Republican Party the   He became the youngest President United States history age 42. He served in roles Governor York, soldier. Roosevelt is famous his personality: of His last name, mispronounced, is, Roosevelt, "pronounced spelled 'Rosavelt', 'Rose.'"
+
+[DOC 4 | id=doc_gold | title=Wikipedia]
+Engraving of Millard FillmoreIn 1828, Fillmore was elected to Assembly on Anti-Masonic ticket, serving 1829 1831. was a Thurlow the the Congress 1832, 1833 1835. re-elected 1836 the 25th the 27th 1833 1843, a candidate re-nomination 1842.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+* Wilson was president of the American Political Science Association in 1910.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork-B Chronicles is the second companion book to the "Animorphs" series, written K. Applegate.  respect to continuity the series, it takes place before book #23, "The Pretender", although events told story occur between Ellimist Chronicles" and Andalite Chronicles".  book introduced Tobias, free Hork-Bajir, story of how the Yeerks enslaved the Hork-Bajir, and how Aldrea, Andalite, Hork-Bajir, tried save their world the invasion.  Hamee's story narrated view Hamee, and alternating the "Megamorphs" books.
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. A. Applegate, and published by Scholastic.  It is told in first person, with all six main characters taking turns narrating the books through their own perspectives.  Horror, war, dehumanization, sanity, morality, innocence, leadership, freedom and growing up are the core themes of the series.
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia-M "Sparviero" (Italian for sparrowhawk) was three-engined Italian medium bomber wood-and-metal aircraft, 1937 1939 set records, qualifying bomber the world. Italy aeroplane the nicknamed "il hunchback").
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sak (櫻井 born 1966 Japanese musician singer-songwriter.  vocalist rock band Buck-Tick since previously 1983. released solo album "Ai alongside project called Mortal.
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies!  (Japanese: 毎日晴天! ) is a Japanese manga series written and illustrated Ninomiya.  manga licensed Manga Publishing 28 2008. It's about four brothers living together, when one brother's old school flame turns and claims that married brothers' wild older sister, who found, bringing adopted son.
+Answer:

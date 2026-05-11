@@ -48,8 +48,12 @@ def build_chat_generation_input(
             )
     else:
         ids = tokenizer.encode(raw_prompt, return_tensors="pt", add_special_tokens=True)
+    if hasattr(ids, "input_ids") or (isinstance(ids, dict) and "input_ids" in ids):
+        ids = ids["input_ids"]
     if isinstance(ids, list):
-        ids = torch.tensor([ids], dtype=torch.long)
+        ids = torch.tensor([ids], dtype=torch.long) if ids and not isinstance(ids[0], list) else torch.tensor(ids, dtype=torch.long)
+    if ids.dim() == 1:
+        ids = ids.unsqueeze(0)
     return ids, raw_prompt
 
 

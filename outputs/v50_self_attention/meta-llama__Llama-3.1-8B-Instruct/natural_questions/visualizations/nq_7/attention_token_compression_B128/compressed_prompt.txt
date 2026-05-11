@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did the Gettysburg address argue that America was born?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+He found in the Declaration justification for Whig economic policy and territorial Nothings. In that all men were created free, Lincoln and argued freedom advancement, the population.
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+In 1906, universal suffrage Finland, the happened. However, suffrage meaningless, independence ground,
+
+[DOC 3 | id=doc_gold | title=Wikipedia]
+Adams, a the American a independence in 1776; "Colossus Independence". negotiator Great the the conduct the his a Quasi-War
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* Gore Vidal. Lincoln ISBN 0-375-70876-6, a novel.
+
+[DOC 5 | id=doc_4 | title=Wikipedia]
+An electric car company, Tesla Motors, to Nikola Tesla. the he were today, Nikola our and his with and approval.  Why the Name "Tesla"?, Tesla Motors, Inc., 2006
+Answer:

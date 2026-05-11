@@ -1,0 +1,14 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: When did the Gettysburg address argue that America was born?
+Contexts:
+[DOC 1 | id=doc_0 | title=Wikipedia]
+He found in the Declaration justification for Whig economic policy and opposition to territorial expansion and the nativist platform of the Know Nothings. In claiming that all men were created free, Lincoln and the Whigs argued that this freedom required economic advancement, expanded education, territory to grow, and the ability of the nation to absorb the growing immigrant population. Guelzo pg.194-195
+
+[DOC 2 | id=doc_1 | title=Wikipedia]
+In 1906, universal suffrage was adopted in the Grand Duchy of Finland, the second country in the world where this happened. However, the relationship between the Grand Duchy and the Russian Empire soured when the Russian government made moves to restrict Finnish autonomy. For example, the universal suffrage was in practise nearly meaningless, since the emperor did not approve any of the laws adopted by the Finnish parliament. Desire for independence gained ground, first among radical nationalists and socialists.
+
+[DOC 3 | id=doc_gold | title=Wikipedia]
+Adams, a sponsor of the American Revolution in Massachusetts, was a driving force for independence in 1776; Jefferson called him the "Colossus of Independence". He represented the Continental Congress in Europe. He was a major negotiator of the eventual peace treaty with Great Britain, and chiefly responsible for obtaining the loans from the Amsterdam money market necessary for the conduct of the Revolution. His prestige secured his two elections as Washington's Vice President and his election to succeed
+
+[DOC 4 | id=doc_3 | title=Wikipedia]
+* Gore Vidal.
+Answer:

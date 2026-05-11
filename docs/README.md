@@ -2,9 +2,12 @@
 
 Public documentation for the AttentionBasedCompression project.
 
-- [WORKFLOW.md](WORKFLOW.md) — end-to-end pipeline walkthrough.
-- [FEATURE.md](FEATURE.md) — method overview and design decisions.
+| File | What's inside |
+|------|---------------|
+| [SETUP.md](SETUP.md) | Install, configure, run modes (local / hybrid), full-dataset setup, hardware sizing |
+| [WORKFLOW.md](WORKFLOW.md) | Method motivation, the algorithm stage by stage, the two-prompt design, R2 refinement, design rationale, knobs, references |
+| [RESULTS.md](RESULTS.md) | Numbers from the latest run (R1 baseline + R2 refinement), per-cell EM/F1 deltas, caveats and limitations |
 
-For exploratory testing and inline visualizations, open [`notebooks/preliminary.ipynb`](../notebooks/preliminary.ipynb) in Jupyter.
+For interactive exploration with inline figures: [`notebooks/results.ipynb`](../notebooks/results.ipynb) (run-output dashboard) and [`notebooks/preliminary.ipynb`](../notebooks/preliminary.ipynb) (hand-picked-example debugging).
 
-The notebook is committed with cell outputs (figures inline). Re-running the notebook will produce a noisy diff; this is expected. The notebook is intended as an inspectable artifact, not a regression check.
+Both notebooks are committed with cell outputs so the GitHub view is informative without re-running. Re-executing produces a noisy diff — expected.

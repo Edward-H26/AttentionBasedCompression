@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork- companion book "Animorphs" series, continuity the enslaved world Hamee,
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is a science fantasy series of young adult books written Katherine K. told first person, perspectives. core themes series.
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia- a three-engined a wood-and-metal aircraft, 1937 1939 low-wing the the best-known aeroplane was its nicknamed
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sakurai (櫻井 敦司 Sakurai born March 7, 1966 is a Japanese musician and singer-songwriter.  He has the vocalist of the rock band Buck-Tick since 1985, previously their drummer from 1983. released the solo album "Ai no Wakusei" 2004 a member of Schwein alongside Hisashi (KMFDM) and Watts.  In 2015, formed a solo project called The Mortal.
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies!  (Japanese: 毎日晴天! Hepburn: Mainichi  is a Japanese manga series written illustrated Etsumi  The manga licensed America Juné imprint, released first volume 28 2008.  It's about four brothers living together, when one of brother's flame turns up claims married the wild older sister, who nowhere to be found, bringing adopted son.
+Answer:

@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=The Hork-Bajir Chronicles]
+The Hork-B is second companion book to "Animorphs" series, continuity it Chronicles" Chronicles". story Yeerks enslaved Hork-Bajir, invasion.  Hamee, books.
+
+[DOC 2 | id=doc_gold_1 | title=Animorphs]
+Animorphs is a science fantasy series of young adult books written by Katherine Applegate and Grant, the A. Applegate, Scholastic.  It told first person, with six main characters turns narrating the books perspectives.  Horror, are core themes the series.
+
+[DOC 3 | id=doc_2 | title=Savoia-Marchetti SM.79]
+The Savoia-M medium bomber 1939 records, the aeroplane nicknamed
+
+[DOC 4 | id=doc_3 | title=Atsushi Sakurai]
+Atsushi Sak musician rock 1983.
+
+[DOC 5 | id=doc_4 | title=Clear Skies!]
+Clear Skies! (Japanese: manga series written illustrated 2008. about brothers son.
+Answer:

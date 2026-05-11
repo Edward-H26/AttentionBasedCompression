@@ -155,12 +155,24 @@ def write_deletion_audit_csv(
                 "kept",
                 "removal_reason",
             ])
+        # Per-method removal-reason labels.  When a new method is added (e.g.
+        # llmlingua2) it should claim its own label here rather than fall
+        # through to the generic baseline tag.
+        _removal_reason_by_method: dict[str, str] = {
+            "attention_token_compression": "low_attention_under_budget",
+            "llmlingua2": "llmlingua2_classifier_drop",
+        }
         for u in word_units:
             kept = u.unit_id in selection.kept_word_unit_ids
-            removal = None if kept else (
-                "low_attention_under_budget" if selection.method == "attention_token_compression"
-                else "first_n_truncation"
-            )
+            method = selection.method or ""
+            if kept:
+                removal = None
+            elif method in _removal_reason_by_method:
+                removal = _removal_reason_by_method[method]
+            elif method.startswith("first_n_top_"):
+                removal = "first_n_truncation"
+            else:
+                removal = f"{method}_drop"
             writer.writerow([
                 result.example_id,
                 result.budget,
@@ -181,8 +193,8 @@ def write_failure_record(writer: JsonlWriter, record: dict[str, Any]) -> None:
 
 
 def open_writers(output_root: Path, model_id: str, dataset: str) -> dict[str, Any]:
-    safe_model = model_id.replace("/", "__")
-    base = output_root / safe_model / dataset
+    from compression.utils import safe_model_dir
+    base = output_root / safe_model_dir(model_id) / dataset
     return {
         "native": JsonlWriter(base / "results.jsonl"),
         "sidecar": JsonlWriter(base / "attention_compression.jsonl"),

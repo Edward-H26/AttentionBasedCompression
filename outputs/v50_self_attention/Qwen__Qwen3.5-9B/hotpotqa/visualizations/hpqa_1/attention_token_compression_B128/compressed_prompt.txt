@@ -1,0 +1,17 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+Contexts:
+[DOC 1 | id=doc_gold_0 | title=Shirley Temple]
+Shirley Temple Black (April 1928 American actress, diplomat who Hollywood's child actress 1935 1938.  adult, she named United States ambassador to Ghana and to Czechoslovakia and served Chief Protocol of States.
+
+[DOC 2 | id=doc_gold_1 | title=Kiss and Tell (1945 film)]
+Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer.  In the film, two teenage girls cause their respective parents concern start interested boys.  The parents' is worse influence causes solves.
+
+[DOC 3 | id=doc_2 | title=Manga Bible (series)]
+Manga Bible ( industry. (2008,
+
+[DOC 4 | id=doc_3 | title=Dirleton Kirk]
+Dirleton Kirk is situated village Dirleton, Scotland.  church
+
+[DOC 5 | id=doc_4 | title=Westminster School, Adelaide]
+Westminster School is Prime Robert 1978,
+Answer:

@@ -1,0 +1,12 @@
+You are a question-answering assistant. Read the contexts and answer the question with the SHORTEST POSSIBLE answer span — typically 1-5 words copied directly from the context. Do not write a full sentence, do not restate the question, and do not add explanations. For yes/no questions reply with exactly 'yes' or 'no'. If the contexts do not contain the answer, reply with the shortest answer span you can recall from your own knowledge — never refuse and never say the contexts lack the answer Question: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Contexts:
+1 Trigiani
+ American author television writer film director entrepreneur Greenwich Village. published novel 2000.
+ 2 Stone Gap
+ 2014 Trigiani Donna Gigliotti Altar Identity Studios Media Society. Based 2000 novel Virginia Big Stone Gap. Virginia Film Festival November 6 2014.
+ 3 Adwa
+ March Italy. Italy Ethiopian sovereignty.
+ 4
+ drifting New. MotorSport. 2003. championships Pro-sport. competitors-sport.Drifting New Zealand. Japanese D1 Grand Prix. longest running drifting.
+ Poloru Malayalam song Shaan. Sachin Warrier Remya Nambeesan. awards.
+Answer:
